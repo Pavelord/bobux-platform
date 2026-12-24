@@ -1,0 +1,3421 @@
+{
+  "format": 1,
+  "scope": "Common client runtime/scene/native source definitions; generated app identity, export and resource profiles are separate. No server source or private resource inputs.",
+  "entries": [
+    {
+      "path": "addons/luaAPI/luaAPI.gdextension",
+      "size": 1471,
+      "sha256": "e8ef61f86c60ed5fdec458bf0b22cf570ceeaedce021573749120750e0b00851"
+    },
+    {
+      "path": "addons/rbxl_importer/brick_surfaces.gdshader",
+      "size": 2270,
+      "sha256": "3cafa441dcf92c70875b213b2552a10c1aada5b0a6ee35de6a13c7de295dc17c"
+    },
+    {
+      "path": "addons/rbxl_importer/bxms_map_preflight.gd",
+      "size": 5039,
+      "sha256": "9dc3ada32a716824193de7d3691c51ffa58628e109e6bfc358e4fca083015336"
+    },
+    {
+      "path": "addons/rbxl_importer/bxms_material_catalog.gd",
+      "size": 10890,
+      "sha256": "03a86de184d78b23a27c18ae6b88c775cf171961c794380f752b766bbe2a7498"
+    },
+    {
+      "path": "addons/rbxl_importer/import_progress.tscn",
+      "size": 1493,
+      "sha256": "e1b5c36c6f1dde47663061fcbdc79d5361eee7cf989d5de39e488b6e62733070"
+    },
+    {
+      "path": "addons/rbxl_importer/importer.gd",
+      "size": 294,
+      "sha256": "0fea50a5232496ba2b4ab97e47572590804c0f8360dff51a1d6a4fd47b28d5ea"
+    },
+    {
+      "path": "addons/rbxl_importer/instance_builder.gd",
+      "size": 17372,
+      "sha256": "f042a0e8e10cf4841a7cf13d538e968ac65f181f19a518a7fc93f02bdd38b670"
+    },
+    {
+      "path": "addons/rbxl_importer/legacy_place_migrations.gd",
+      "size": 16772,
+      "sha256": "a5bb57d5703582e6a6aea33358e71389631d32b5e6ef726314868d3ea1364604"
+    },
+    {
+      "path": "addons/rbxl_importer/material_cache.gd",
+      "size": 29792,
+      "sha256": "8700cf03704e2c6c125e17fd2717c3d96cc7e2e7e6c7259336a1cca1018a331b"
+    },
+    {
+      "path": "addons/rbxl_importer/plugin.gd",
+      "size": 909,
+      "sha256": "3badffad107101623a5907e51cf3531e5421b0daf946e6d8a6b8f4dd27fe5eb8"
+    },
+    {
+      "path": "addons/rbxl_importer/rbxl_converter_bridge.gd",
+      "size": 5935,
+      "sha256": "8264a7ef4808e13188e67449f65375d104c892e719f60fdb0c63294256c9ea4b"
+    },
+    {
+      "path": "addons/rbxl_importer/rbxl_importer.gd",
+      "size": 4591,
+      "sha256": "eb336096bc0b6b5e639aca963dd56f0122409c2adc6a1a0709c2162444677cbe"
+    },
+    {
+      "path": "addons/rbxl_importer/rbxl_runtime_importer.gd",
+      "size": 127532,
+      "sha256": "4bef2bbcb95487e7b0899a0c5844ae24f8fcfc5f5c6ff8c864ca3aba2b7f65a6"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_bxms_loader.gd",
+      "size": 10406,
+      "sha256": "add8e505a7a9d5a5b434651779391d236a5c4a4de777fafcfbd398dbdb313021"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_bxms_v2_loader.gd",
+      "size": 5294,
+      "sha256": "4900c488620c50fff549eaa9d9da0d88c7c52810b94cfba12521a814d13444fd"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_csg_physics_loader.gd",
+      "size": 9810,
+      "sha256": "3e8a157471a74abbdf527c4a9093a2bbd41a226fdfeaaae2eb93986f0aadbff7"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_gui_runtime.gd",
+      "size": 63120,
+      "sha256": "cc6f0aa1aa9206f7165c049488401006edc7b43d26964b5df0bf2dc9d935f29a"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_mesh_json_loader.gd",
+      "size": 5167,
+      "sha256": "eb317d79eda9f4d789121a7ae72f530c1571dfd965c8d855da49cd30896ec339"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_mesh_proxy.gd",
+      "size": 7464,
+      "sha256": "fbff2859d3888a6f26d90b026b983194810085ceaa90b09721d9840c4f56c67c"
+    },
+    {
+      "path": "addons/rbxl_importer/roblox_sky_material.gd",
+      "size": 10101,
+      "sha256": "a7634046eab37a0820cbc2a0b693e26a33d478e8949e804b12a06b8348a54755"
+    },
+    {
+      "path": "addons/rbxl_importer/terrain_builder.gd",
+      "size": 4251,
+      "sha256": "25ae332a64bb5fabcbaecec9ee4507e4f201073ea2fc307029de057e0ce45c02"
+    },
+    {
+      "path": "addons/rbxl_importer/wedge_mesh_builder.gd",
+      "size": 9651,
+      "sha256": "f936fcf73784367805d4d75e76df7854748ddf6371505a3953cf4ca65d32600b"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/import_asset_paths.gd",
+      "size": 1325,
+      "sha256": "3b04f6aca833adc91f5d6aaae25e7e9c7df096726272096e40c05497d7523cac"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/import_asset_policy.gd",
+      "size": 6746,
+      "sha256": "21f68c449f9451a649eadbe93a1f257113059b77fc8dc5136fc9a7c06094aee5"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/attributes.gd",
+      "size": 2448,
+      "sha256": "0d21e96eae86f70f285f2063044002d208dda66ee7a4aa5982e7e4d53111dc1e"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/binary.gd",
+      "size": 17826,
+      "sha256": "0ad22a69dba701f7dee898233b77fb75fb0887a6b1b6ff204a8baa1b3ee05a62"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/blob_pool.gd",
+      "size": 2193,
+      "sha256": "1ecfcb94993a08f9d752ee1b7e2e13baf274bc15d0b124f6015a678da388b51c"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/chunk.gd",
+      "size": 8390,
+      "sha256": "82445d14c373a822f1602f807bc2680cd881ed1e4634c40e79b6c2075b588fed"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/properties.gd",
+      "size": 7121,
+      "sha256": "5c0ca4f7e1b832bb46a00f12a43afb34bb567f9aea2681e0add3c39003f0c4ff"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/writer.gd",
+      "size": 8170,
+      "sha256": "1b6798334b61ee11c94a8c9f118356327389663fb595149fd9af2056f49ba1ad"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/xml.gd",
+      "size": 16406,
+      "sha256": "bc0fe3c6a5e8ad67071756cd41c82883886351353e6f933db6c36262d6bedd88"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/native/xml_values.gd",
+      "size": 11765,
+      "sha256": "059148356a7189677970f699ac912a6f4371cbb4ed6eda74fe034ad276bcf6c7"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/rbxl_converter_bridge_v2.gd",
+      "size": 9829,
+      "sha256": "75ae0f2d3faf0c30398420e824685d65d094ff6072e58119d26ddde6cad3dadc"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/rbxl_runtime_importer_v2.gd",
+      "size": 151225,
+      "sha256": "4c23f7912889c03fbeff2a6d1caa4c709b5cb0d7010ee9d66557b27a0b50e744"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/smooth_grid_preview.gd",
+      "size": 7239,
+      "sha256": "022737a1b3304d297907732da58fb40eff431b78bdc25f4ac9cd8ba528e1f7dd"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/smooth_grid_v2.gd",
+      "size": 7067,
+      "sha256": "1c0f0d879593234457ce78244d01aa105085fa2d29eb5cc3110223d8bac87285"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/studio_blob_pool.gd",
+      "size": 3805,
+      "sha256": "e83c5b96019a0888b55ec38d81b224a0ada3b75df0f61c7da612ad770f6ac258"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/studio_cache.gd",
+      "size": 2922,
+      "sha256": "a0ea36fbf865f1b288acbeaa8dc6fbbeb5794d03815bd7bbb24e0cafe770e050"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/studio_row_buffer.gd",
+      "size": 3339,
+      "sha256": "deee4110d12009f9582fa3a88d05ea4502797506cb8738a3f0a9f35ff53422a9"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/studio_row_policy.gd",
+      "size": 2545,
+      "sha256": "3fdc5198b2edef4d56eaac55a2fcc5ebc0e727e55ebb7534bec4a3ca4eb5f9c0"
+    },
+    {
+      "path": "addons/rbxl_importer_v2/studio_rows.gd",
+      "size": 3007,
+      "sha256": "5e13af35d26efe81e0f7744c66fdfbba94ab7d872716c5f0eda1625626da6cee"
+    },
+    {
+      "path": "addons/roblox_runtime/audio_file_loader.gd",
+      "size": 4651,
+      "sha256": "f3d29c88294e9e3dc64d3c81e2ef08ab9424a5c33ec76faca0ef9315396f9468"
+    },
+    {
+      "path": "addons/roblox_runtime/authored_part_details.gd",
+      "size": 9234,
+      "sha256": "688221666f36554cdf205217c64f6a783935c0d97733f3934f8f50b817baa104"
+    },
+    {
+      "path": "addons/roblox_runtime/bobux_geometry_codec.gd",
+      "size": 4501,
+      "sha256": "93ff34bd463c1a333a5f3bbd31303c32bc2623413f36f5258b080b9d3ba6d60b"
+    },
+    {
+      "path": "addons/roblox_runtime/bobux_json_integers.gd",
+      "size": 2253,
+      "sha256": "6b6d2fb71c162ce96656a65f4b079632c222c6a456b70bd74ce8906e4e51db77"
+    },
+    {
+      "path": "addons/roblox_runtime/bobux_map_json.gd",
+      "size": 8729,
+      "sha256": "ab7023fb00fb9af31c567b4adf9f8c9e76ee3a7cc21040914c5e5fb30d8a5b87"
+    },
+    {
+      "path": "addons/roblox_runtime/bobux_r6_geometry.gd",
+      "size": 5988,
+      "sha256": "d4bc30865ce05ad3b2a375213b9d885968c285752e8b0b315f77233c0c309535"
+    },
+    {
+      "path": "addons/roblox_runtime/bobux_record_file.gd",
+      "size": 1801,
+      "sha256": "d4fb2f0c8a148d4abd358f9786606cad4705b93e9f7b7c758c7c52ef463ea78b"
+    },
+    {
+      "path": "addons/roblox_runtime/brick_color_palette.gd",
+      "size": 11558,
+      "sha256": "6e5b09ee693f679490d95fa5c9077e9cd3d2434ee5e6573d761723cba3e73138"
+    },
+    {
+      "path": "addons/roblox_runtime/brick_color_reference.gd",
+      "size": 20779,
+      "sha256": "26d64992af2e0e8c3a309cccf15eef24b4dcfd4a26e426900359d65ecf392cc3"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enum_item.gd",
+      "size": 1139,
+      "sha256": "cfd948a81327a5b889129fb2b92fe39634334f61add26553a74cd36e5b2772a9"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enum_namespace.gd",
+      "size": 81553,
+      "sha256": "97eb915f6c9603f4c27f2ee3381f3c7a7fb396b7da94d91fe5dee50a781fc74e"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enum_registry.gd",
+      "size": 7110,
+      "sha256": "b23527fc329323a74deff5921baa7ab04896ca7f7b221f1ffe8c3343318d0efa"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enum_type.gd",
+      "size": 4759,
+      "sha256": "9a4fe4506946c402d6b1edc52fea9c8ec3bfb3e0f544a2b9404fa1cd8fa5d7af"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enum_vm_boundary.gd",
+      "size": 29456,
+      "sha256": "16f438e03dce100545df8fa1f551c2b701dae7645d107908f4fd09d5d95ec105"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_enums.gd",
+      "size": 1690,
+      "sha256": "c43a980a266065166adfc5b4413573a0cee03f35b3b8b90f0660d16f8d09d70d"
+    },
+    {
+      "path": "addons/roblox_runtime/enums/roblox_numeric_enums.gd",
+      "size": 1931,
+      "sha256": "1844983f38d7a2390cfa4d2aed32788d774b5d984bf9a470ef0f3642e053512d"
+    },
+    {
+      "path": "addons/roblox_runtime/grid_texture.gdshader",
+      "size": 1439,
+      "sha256": "859b2f3740e36b3f925b2a109c209eeab06618b39951c5c1aaeb9da272e73cff"
+    },
+    {
+      "path": "addons/roblox_runtime/grid_texture_material.gd",
+      "size": 1523,
+      "sha256": "735f5eb8f31841f05df34682d20967b12ddf76bc4221619c6231cad416a30b0f"
+    },
+    {
+      "path": "addons/roblox_runtime/luau_source_diagnostics.gd",
+      "size": 1832,
+      "sha256": "9d0556e7e72f1a997e4001ae5019bd63a06e2db8c46c29f780d1380b20baf2f2"
+    },
+    {
+      "path": "addons/roblox_runtime/map_asset_priority.gd",
+      "size": 10451,
+      "sha256": "3979e11fef3aefe774908984b1635c70178335afe7127fc950ead28adddad159"
+    },
+    {
+      "path": "addons/roblox_runtime/map_content_cache.gd",
+      "size": 4834,
+      "sha256": "9962f63f12417b283d1e8a094dcf0ab8a018f7be8aae72760f9b70f6407be1b2"
+    },
+    {
+      "path": "addons/roblox_runtime/mobile_render_budget.gd",
+      "size": 2561,
+      "sha256": "434bbbbf11e233faddccbd1e1455616409492ffdcb1b67b76e57d770410569cd"
+    },
+    {
+      "path": "addons/roblox_runtime/persistence/datastore_luau.gd",
+      "size": 12870,
+      "sha256": "511088a02981a1026108b92e5e539763512c54b17eeaea647c5e975c16b6eb05"
+    },
+    {
+      "path": "addons/roblox_runtime/persistence/game_data_client.gd",
+      "size": 5147,
+      "sha256": "053e8cc257556f3d63d9d26e409584e0f594db884c7aa569667bafee85a73acf"
+    },
+    {
+      "path": "addons/roblox_runtime/place_commerce_button.gd",
+      "size": 4160,
+      "sha256": "a8c286e494fdc379f4defca54022c54a2d52618c5e174a76c9e11d573ad0062e"
+    },
+    {
+      "path": "addons/roblox_runtime/place_lighting.gd",
+      "size": 2039,
+      "sha256": "e8e7beb997935c4df7486ddbdda6d11195e9487d87a9038bab6e5b547db519c6"
+    },
+    {
+      "path": "addons/roblox_runtime/published_asset_links.gd",
+      "size": 4602,
+      "sha256": "80d173b04c75a51999bd77b38f939c40dd482314e71daf253468bcdd71afeaaa"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_aircraft_motor.gd",
+      "size": 3468,
+      "sha256": "113e29dec9b30291a6a49f27ea204c62edeafa1288dd8d29a9b3ffa7280be9a4"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_animation_clip.gd",
+      "size": 5508,
+      "sha256": "a173fce605f649f7788771f7e4748ad0cc948d8b089254cc4d935d1b5bb0cf4d"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_animator_runtime.gd",
+      "size": 5876,
+      "sha256": "423c2464c710713a00fb69bc3262f14e188783ed58e969527b08f60ed5ee88d0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_archive_compatibility.gd",
+      "size": 16772,
+      "sha256": "a5bb57d5703582e6a6aea33358e71389631d32b5e6ef726314868d3ea1364604"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_attribute_codec.gd",
+      "size": 6398,
+      "sha256": "ffcb7e997358e2716a6090e2478e599db0720d464f5c6e5ea16a2fe6f0aa65de"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_attribute_policy.gd",
+      "size": 1147,
+      "sha256": "c464c6341c83c9f273133874654e26ae84081d26ed9c24b9c61e0e91c39d64b4"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_avatar_replication.gd",
+      "size": 1579,
+      "sha256": "cc3c64c2e6a6de19ded090614ea992dbde4a548a41f3d7580a5e965119220cd7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_avatar_thumbnail.gd",
+      "size": 5340,
+      "sha256": "397cb9f46442852134834d50bc009443b900a2837ea978804992b418fd25f35a"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_brick_color.gd",
+      "size": 2860,
+      "sha256": "03aa11b31ec49ef05be42846abf26f145835bb767547c37ed0ae89e5ea632371"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_bubble_chat.gd",
+      "size": 1880,
+      "sha256": "585f5e94afcb66edcf3bfc36cbdd2aea600ae926dd2ead99d18984de723470ba"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_bundled_mesh.gd",
+      "size": 1091,
+      "sha256": "9bf831c36119731e5e649014811f3d383d67dc464d0451a5816e04d312b1a872"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_camera_projection.gd",
+      "size": 2003,
+      "sha256": "12c81cda1e86cf0da903a06fd1ec6204e43bea27a5abe4fd7a6abae1f735d54a"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_character_touch_sensor.gd",
+      "size": 2818,
+      "sha256": "40a2f8005702bdde0d22b8ecd402bf8de6fdba5664126c08c40d96eebab03c58"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_character_warmup.gd",
+      "size": 1038,
+      "sha256": "d11b0b1beebff9862817d5089bf3c5363f3c4b4676f6ed517c3a92036b28b2cd"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_class_catalog.gd",
+      "size": 42421,
+      "sha256": "1faa7f2580b107acc18c01b02bbe194572a05d7d7aabdb2ee11db1b7376ab5ca"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_closest_surface.gd",
+      "size": 6087,
+      "sha256": "ccd74bd94141c1a484513c2a4c412c33fa7352d440cd7a9bb110d103f45d54e0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_collection_index.gd",
+      "size": 1466,
+      "sha256": "e55fe081a5e051333860c9201efd43d5761cb1dcc28d52b61630d0e8104ef87b"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_collision_exceptions.gd",
+      "size": 1355,
+      "sha256": "ac51bb14b21c6c10da4827b3516214d220a8c930a186a64b0b5cd0d1b39382af"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_collision_groups.gd",
+      "size": 13998,
+      "sha256": "0c1ffd123c2af3175e5dcd2fe95ba86dfb161790c9a55dfa54475c2a5cf1ac83"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_content_provider.gd",
+      "size": 4179,
+      "sha256": "0d1a2da6168809ce1dd18ecb32b96b8035e572ad3e444da0a0ecdf487923ea6c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_context_actions.gd",
+      "size": 6679,
+      "sha256": "79feed7836c3458a7b8c85ff1f3fa6d82374faff9920d6c92dfb7cbcc73902e7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_cylinder.gd",
+      "size": 2421,
+      "sha256": "71b8edda61f932040205be73144f626e726b949d540938bb9c74cee2a0810ae4"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_datetime.gd",
+      "size": 7748,
+      "sha256": "86e5d0b5d35c3a1791c7b49bd2da2daa7feae8e82f09c9262fb8f123b701c433"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_default_sky.gd",
+      "size": 1061,
+      "sha256": "60940ed7cc2ded458b6ce36177f8477b6fbe3ab4e01782bef381b185fe24f617"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_default_sky.gdshader",
+      "size": 1177,
+      "sha256": "8f8fb0e3ed2f8ed79fd09424027072272060c5b41cf5543db48170f36eb16871"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_deferred_properties.gd",
+      "size": 3464,
+      "sha256": "1c3e7214322d2a1601b78ab7b8b6a32da4f906adb6666a87f5a3701d9930adce"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_dimensions.gd",
+      "size": 3480,
+      "sha256": "5b9d9b69bc5afff2b47e5dca841e30f7c75be80bd9e075542aff3058684c72ca"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_encoding_base64.gd",
+      "size": 1880,
+      "sha256": "74dbe2a27846c51c5632b0c6a2c8f9cc6166dbfb368fbd82e3dd16428fe181bd"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_environment_snapshot.gd",
+      "size": 3563,
+      "sha256": "fc08956cd810ff2a18aae759f3c0d42e69556bc97c404e0bf3809c133b116bec"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_explosion.gd",
+      "size": 2960,
+      "sha256": "378ce0940dc1172243496ed98850b8ac4cc566aae514213dcd3dce490e660e37"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_face_texture.gd",
+      "size": 15332,
+      "sha256": "1361417c5c4edea4df57400ed826c5dfa1a9a27dcb277bcaa35e40154d79897a"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_font_face.gd",
+      "size": 5472,
+      "sha256": "d8508b801a235e29cd9d2e3f7657839766c22b1d8cd54ab3981a6bbd25e59c37"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_function_result.gd",
+      "size": 2759,
+      "sha256": "2be5156a1cf534f9de6e84f80992b8f48e4e3f2c5c41c5a00c18d387f6e0a170"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_gui_insets.gd",
+      "size": 3585,
+      "sha256": "2f5109463114742e42daca6edf1559b3537f19584bdb87c5300b9104cdfc6ecc"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_gui_values.gd",
+      "size": 3498,
+      "sha256": "3d23742dde5a4fc59d2d0969f810bc4d5c74938195bdc81ab4a615656a2d616c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_heavy_body.gd",
+      "size": 1280,
+      "sha256": "d8715a7913438808a6d0ee530b30dcf978e27f96fc8465da39addcc13fe43b41"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_hinge_constraint.gd",
+      "size": 8487,
+      "sha256": "76f444ad873fd66429d507b6235ded4761a36c1c1e8d30cd9ace280c74b11da6"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_http_serialization.gd",
+      "size": 7907,
+      "sha256": "e4ae6a3ce9a85f3587155f725fa2e2a59c2c24487b769bae859074104bcbb84f"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_humanoid_motor.gd",
+      "size": 12891,
+      "sha256": "542fc10405ba05e2103727802ce26fecae08b237343717b28e3a00b0c7d425a7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_inline_static_shape.gd",
+      "size": 1693,
+      "sha256": "06f0e9321050e3b246da050e4485e3155748dbbb7e25d596ecf03396ef5dacf5"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_instance_handle.gd",
+      "size": 2082,
+      "sha256": "0a031dcf025534a4306b069f7c4397a4ab14962455b505d0c2efd07e9da51fe3"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_instance_ownership.gd",
+      "size": 1189,
+      "sha256": "2a6789d8bccd413228b633887b4a1848d6adf975640ccb4ccbd523df309cd094"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_instance_selector.gd",
+      "size": 7435,
+      "sha256": "cf40d915ce3b44235e67c60ff1a1d76f853cfa57376f1ce290fe1e5b7a484894"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_instance_tree.gd",
+      "size": 6649,
+      "sha256": "eccf2080c9f9c9adb8f7572aa31dd80739eef5f8c04b8b059166ee2945a4b0a3"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_int16_values.gd",
+      "size": 4246,
+      "sha256": "e92b2b609d2b78f5104ea197ddeef1df276b7ebc06dcaaa52eaf68e9da0672d7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_interaction_authority.gd",
+      "size": 2032,
+      "sha256": "ae22299d8140ab91d0610dc155b38a33d13d325b687f7ab94c47d734d96a8198"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_interaction_runtime.gd",
+      "size": 5847,
+      "sha256": "901e0823f03cdba702a059373746db9de59259ee8066e8729a7fb12fa7e6650c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_inventory_controller.gd",
+      "size": 23997,
+      "sha256": "3124e6748aebbceba69f8794ca3849ebc9cd40306c7626c5759966c26a7543a0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_joint_graph.gd",
+      "size": 2909,
+      "sha256": "1073a24fa438f7bb70f9fb1048743b3dacea05791c419f39c24808d97c6888d2"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_joint_runtime.gd",
+      "size": 10368,
+      "sha256": "8f74280ff10f2059dfb13839d39f90082b5a3f8007cca8afb76065650aeb07a2"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_legacy_motor.gd",
+      "size": 3832,
+      "sha256": "2b8e312687ff02c903403f892e580cb9d6f95e63fad2f31859c331bf9bafb7e0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_legacy_world_rays.gd",
+      "size": 1496,
+      "sha256": "fc47d9660b517ff96c5cd7a0d7c494ee0dc802968a2226e3b07ef090196001d9"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_lighting_profile.gd",
+      "size": 2219,
+      "sha256": "8cdd46fd564b5b90b8ae41922e51a6c4c07b04a2ebfa87b8e96925dec2b247de"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_live_gui.gd",
+      "size": 40947,
+      "sha256": "6ac324203644f0653e66bd331e4498b0fbec141adcff4ff0554ffb609feb8a40"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_live_image.gd",
+      "size": 402,
+      "sha256": "1e0c386dece5736be35419012822c3a9bcb1a9dd583c676df12ceb82194763f0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_localization.gd",
+      "size": 9063,
+      "sha256": "522a0fb7d6d6f08c54ebc119e7741dfbf48691858b8bcbd9c9979d9b8ea7d907"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_localization_data.gd",
+      "size": 7033,
+      "sha256": "e6251ee5d511b117e1e7f6924fa84c4ad12eae000170bc9f8d7fa573693edca7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_localization_format.gd",
+      "size": 3936,
+      "sha256": "efd3901c02fc05960839eb4dc5ce2d2dabbc4cd9f8206b513385fa69ff4dade0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_lua_string.gd",
+      "size": 1954,
+      "sha256": "acf0ea159abb0e0f091fc8ea9d6a1456c3df4fa8b968ed805b029ad366acd8ec"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_manifest_assets.gd",
+      "size": 6267,
+      "sha256": "9779c9c1228822abaac33481c0777c240b9817758a4700db947b2557098b2e4e"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_model_geometry.gd",
+      "size": 1789,
+      "sha256": "bdba775aea38e1c5efce2960a59c1382084b57306f0faae4bb2d6c28f1dc68a7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_model_pivot_wire.gd",
+      "size": 2000,
+      "sha256": "55bd45309c2d7c2173185e26ca8938179e29696f29a488ce072a4f5db221997f"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_model_scale.gd",
+      "size": 8153,
+      "sha256": "3cd6646401765c3d565c3f3a54a64245c0aac84351909ccb527d080905663826"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_neon_transfer.gd",
+      "size": 2891,
+      "sha256": "f78a98c439116b0fd5f99bfc2e99dc8f97caeaa14e64f013ff4e8674d211005c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_no_collision_constraint.gd",
+      "size": 7584,
+      "sha256": "f0b7c2229d0f931ec84fb211904ebe2042fccb51f2bb1f6c5b0b063cf85ccd5f"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_page_layout.gd",
+      "size": 12594,
+      "sha256": "0c29fb015fa24fb2e6b47862ee0c6a2abdcd28afb50e64236032775f70a8e67c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_part_dimensions.gd",
+      "size": 3364,
+      "sha256": "471e37b5dc9cfe1d7bdf3a686d0b18b2e4b989b08ccd75ab903deac501382d41"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_part_physics.gd",
+      "size": 13869,
+      "sha256": "fe60e3d7e848983483378d204a31e76bd384f02c4587c8ab54654ca13c3b1743"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_particles.gd",
+      "size": 9360,
+      "sha256": "f6cc42339d17a53f0db0e3fef8ac19ecdc00d2dbc55ad38382716ae4bc7c79e6"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_pathfinding.gd",
+      "size": 9196,
+      "sha256": "5b1b272ffc69bb4d7130aef49f6b4d2361e778b2737217c0d76bcbc2eb9eb5af"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_perspective_fov.gd",
+      "size": 4606,
+      "sha256": "6c257f5a2f72cbc996795b5e96e02d53261fb0b3e611579246544bec0fc3f3a2"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_player_directory.gd",
+      "size": 3847,
+      "sha256": "9843a0ef0f532fa47ae95685c5a9539f71014bb6002afad5f9844354616db321"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_preview_respawn.gd",
+      "size": 1923,
+      "sha256": "1d82ccc9ee93149739fbb5066cd18a5359641181dbc283c6da28f0304ac4a321"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_remote_values.gd",
+      "size": 3825,
+      "sha256": "8d477c5a28371cf9252e771f89e6f4b41d0f27a0450873481055e7bdef02d54d"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_render_batches.gd",
+      "size": 9601,
+      "sha256": "96bf164747e8b7cd5a7223d5101496d018854dee9f457edfce4ea7e4f9c13f43"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_render_resource_lifecycle.gd",
+      "size": 1691,
+      "sha256": "7259c3ff6cb0ceb3747c342d295fb350a3456538c6c595a6e088be3ccc0adbd6"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_ribbon_visual.gd",
+      "size": 8024,
+      "sha256": "ad77be7155050f0e50a5ceffd1484356362256deea92e069e142b9102153cba9"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_room_ticket.gd",
+      "size": 4168,
+      "sha256": "6db0f38e91cc77f2feb88e3aa8632860fcea9c810a49fe9361483a45b5f36dba"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_script_execution.gd",
+      "size": 2930,
+      "sha256": "af7799ecf84033b6618e4479e96000687fdbc3106eac06d4d318fb133335ea17"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_seat_authority.gd",
+      "size": 3759,
+      "sha256": "f1a9d2e808ccc8fd93d4dea999ed63f8259d0a1776ff27a182e34817e9f5fa78"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_selection_box.gd",
+      "size": 7589,
+      "sha256": "cb28deb3bd3b13b9ad5a27e750858e562debab5a0a81db25435761e8e347d263"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_sequence_types.gd",
+      "size": 4740,
+      "sha256": "f8fe81585f433d17da6d22186cd7addc9d509ec282ce71f16411e0b5bc7c5102"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_server_clock.gd",
+      "size": 1088,
+      "sha256": "6f570df36640b0fe1761f0f0552ef224291a1d5c3723463134406bcd728b096c"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_shader_cache.gd",
+      "size": 1409,
+      "sha256": "97d97e133e1a48a469faa05ebc048c086426b8a26ee74aba6b46a9edbcab2e2d"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_shader_compatibility.gd",
+      "size": 2197,
+      "sha256": "3dcaec91ce47fa962ddba4374b9b716052930a28cf11da1f5a8b2cb9745f1039"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_shape_queries.gd",
+      "size": 10947,
+      "sha256": "9c17af07f92343aafd867c288489ba65aeb36c1ae812eea06248114b9ae2ce74"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_sound_groups.gd",
+      "size": 3468,
+      "sha256": "7cc37eb892897b6166df874eed5b56db70d2bf10bbaa5fafee425c1d0a03e422"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_sound_runtime.gd",
+      "size": 14843,
+      "sha256": "1939f43d23cd6a381139c519089ca977ad52628dd976a092fa5cd526b77501a0"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_spatial_query.gd",
+      "size": 16535,
+      "sha256": "b04cd417aadbcbc5654f5e778445c3d4c92fc6bf7f68acd80f69b78ca7a1daec"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_streaming_index.gd",
+      "size": 5544,
+      "sha256": "f532d1cd6b45a78001c619c9602a5d2980b1ee31f0c37667b2006b6740149864"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_surface_appearance.gd",
+      "size": 4247,
+      "sha256": "65dfed2a755065d0237515649295109945306b4535dd90f449793a714416c9dc"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_surface_assembly.gd",
+      "size": 27913,
+      "sha256": "7f1404e52b81dfcde787401220daecd6c404a2670b24dde43454bfdaabd6249f"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_surface_joints.gd",
+      "size": 12901,
+      "sha256": "3a2f646da511f98b61704558a24efe2b6630f1955a542993d1d6b790b6a73fed"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_terrain_runtime.gd",
+      "size": 10614,
+      "sha256": "2027f7c45459355792c1ff9bcd9fbc1f3fd3635c4e6ebf0bb8dc7c4b8f549d6a"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_text_metrics.gd",
+      "size": 6083,
+      "sha256": "65768a83b912a564700cf0ef04aa0b50ebb20884c3d24459e92e471bcdb3b2c7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_textbox_input.gd",
+      "size": 2875,
+      "sha256": "bc9d4fcdd6ecd9c46c3112c6c196efbe352f0012948f3bd86c9f7bc4637220b5"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_texture_assets.gd",
+      "size": 2852,
+      "sha256": "e464ff8ff988f3d45fe3d98f8562c91045616ffd19c2123ab3a32c7bda8ebb34"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_tool_network.gd",
+      "size": 6962,
+      "sha256": "74474539830110bff9583f6d8deba3b38fe310506a2d90a442a1644b06fac1c5"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_touch_contacts.gd",
+      "size": 6038,
+      "sha256": "2a43c4c09cd4b4421026b96ffd88db9994aa2b8b56ca5ca5934a567303218f97"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_touching_parts.gd",
+      "size": 1952,
+      "sha256": "50f52070fc3de0cc8b2a99ff4615fa4675bd1247ff49dcf2ee4bd5e508b7d577"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_tween_easing.gd",
+      "size": 1381,
+      "sha256": "9e8cda15a61bf61b984511172b90f40585bf4453d366a2212b4b790e3c44c201"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_typed_attribute.gd",
+      "size": 6884,
+      "sha256": "8df9a8bb7a7fc0b2bbaf8dfb4b90477b30863c7278465220cd36cddff55a1716"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_ui_drag_detector.gd",
+      "size": 19757,
+      "sha256": "826fa22264187dccb44328fd9513bbab29c838a880483dad6210bcc623decbb7"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_user_input_state.gd",
+      "size": 8951,
+      "sha256": "e6afbad4915ada87b71fe693af55dfa46155ad63d9504ff595767b8347201773"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_vehicle_motor.gd",
+      "size": 3560,
+      "sha256": "f3e3bc41a0eb9053b1d8e95b3fbc1f56b48e9d409aa4e3e465ac7cb79295c083"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_velocity_mover.gd",
+      "size": 6418,
+      "sha256": "009d03f26c26678c64faffd65a49eb9426ab55c5bad62d26fc88031fd99e73f1"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_viewport_frame.gd",
+      "size": 7133,
+      "sha256": "e769f884bfb233103ed8f9ca9098f52ccf035f18f9621c4d1cf665921818cbbf"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_walk_grid.gd",
+      "size": 12123,
+      "sha256": "7a41cb907656d0c1e21a3f4ec1a996df6544d42c9309d096530e97652ca00c1e"
+    },
+    {
+      "path": "addons/roblox_runtime/roblox_workspace_fall_boundary.gd",
+      "size": 1903,
+      "sha256": "1acb5ef5d9caf6582eeae34b32cbfc04e9c56e87b530fbc259a7826f53520a28"
+    },
+    {
+      "path": "addons/roblox_runtime/runtime_hud_touch_router.gd",
+      "size": 2235,
+      "sha256": "44bab979105ddb90917fd7e36150b4d0e416672902bf1e3db6dac1acf27f9e19"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_grass.gd",
+      "size": 6807,
+      "sha256": "df90e3ad3774e845e5e5196ec25b04a4ae617787a6a7dc63beb902438c20e4b0"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_grass.gdshader",
+      "size": 1490,
+      "sha256": "71eca7454d4979483bbabf0b68a8e828829abf7e9f053cb9adfcd63ef3154e50"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_ground.gdshader",
+      "size": 116,
+      "sha256": "96e2330e6718cad5ef8e01ce4066535ca09dac7e70551afb26ca86569cb23b55"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_ground_detail.gdshader",
+      "size": 144,
+      "sha256": "204837b0f01b2b341edf9b36c0f44ff7d9c20bccd4e5f060ed2528c3c278f9fb"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_material_colors.gd",
+      "size": 5879,
+      "sha256": "e31c33b711a467899f2c31e42449b92dda5c3497cf363cc655d788178e3f81df"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_materials.gd",
+      "size": 3665,
+      "sha256": "9a14306127075b5b6cf82c004a86267638f2e9834e0f1c3892ea6fc9851d517b"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_surface.gd",
+      "size": 13277,
+      "sha256": "6097c1b384e19c41b606be04cb292f9af7ddf6fd49ecf22d41a68bdba3d572f2"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_surface_net.gd",
+      "size": 9253,
+      "sha256": "71ea139f6c9aeadaab47590b44fee7a06dc4c5811e7406d5fe9edd3b06e293c7"
+    },
+    {
+      "path": "addons/roblox_runtime/terrain_water.gdshader",
+      "size": 3553,
+      "sha256": "90d2e95515c6af08d4eda8635ca85a9323cd6ce2ebf62c7e0cadf12c136c0466"
+    },
+    {
+      "path": "addons/roblox_runtime/winter_hunt_runtime.gd",
+      "size": 12738,
+      "sha256": "c3e0e3592a3753429bc9379773105f6d80e8f73cf02724a0bd8e2857eda14daa"
+    },
+    {
+      "path": "addons/roblox_runtime/winter_sky.gdshader",
+      "size": 2933,
+      "sha256": "3bfef83871a066c74647ee84441ccd8896d887e4a41a7b5ab6b0b527ec52d9b0"
+    },
+    {
+      "path": "addons/roblox_studio/boblox_wallet_dialog.gd",
+      "size": 2256,
+      "sha256": "ad82f659ddf679fa854b70137860667ce8e06b8fe5295fa727977e460adc9762"
+    },
+    {
+      "path": "addons/roblox_studio/bobux_json_document.gd",
+      "size": 12377,
+      "sha256": "f8cf7a6d181585db8c61ddcd110b9fbcc92627cd614a1a006952faeada23080e"
+    },
+    {
+      "path": "addons/roblox_studio/bobux_place_file.gd",
+      "size": 5931,
+      "sha256": "0daa6a9fda60b1e11db3f923fad066f2aec0188a7c17ea3af41a6593045cd9a1"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_character_factory.gd",
+      "size": 13483,
+      "sha256": "8776822d96e5014fe0501a3bd59fc519180895a8ef787ad9761b65978fc2e47e"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_data_model.gd",
+      "size": 35168,
+      "sha256": "9dae17afcfd7f428a748bdde9eb3a5ed1713fd28c5d807ea87fcf1754c4d5221"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_explorer.gd",
+      "size": 31240,
+      "sha256": "31797e29b8418e560dfe010cf976b81eca27e7c100c21769419658c27d969e05"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_input_bridge.gd",
+      "size": 3442,
+      "sha256": "3a71f2131391ef1fef46fc8066a0c34e7612b6ac53ae7fe463730ecb9a03a0f2"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_lighting_effects.gd",
+      "size": 10982,
+      "sha256": "97acfb7d1d112916d9b685674c8b6e280452116d94dd70ab01ff75d9ea8f0f65"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_lighting_inspector.gd",
+      "size": 6499,
+      "sha256": "a0a3241a5784072dea1a7890e6183677bfb5d90871381577b1698be014932555"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_lighting_preview.gd",
+      "size": 9829,
+      "sha256": "730081dd6cafcc56908cae3d6372581ce95e33d7941863efed1ca26a949a6f05"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_lighting_values.gd",
+      "size": 3693,
+      "sha256": "b72662675cf775b6dccd413152eb924562d104a8200c1fbeab4a628d644f310d"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_lua_lexer.gd",
+      "size": 4178,
+      "sha256": "6211ffe60711feea23f8208f877e61ed3a26e0644ceba496ea7bd465fa715b16"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_luau_syntax.gd",
+      "size": 6489,
+      "sha256": "ae14d9f0955591b027dd69c5163ef0b3bc75395a8b03bb2fd569e9a9eeb6edfa"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_properties.gd",
+      "size": 90348,
+      "sha256": "ec8512cade9203e0c33dcd81253da2aeed4affa243cbc425b27e9b689e151669"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_script_contract.gd",
+      "size": 1874,
+      "sha256": "726f686339062ccbdde0320f7edb3aa2e913c4a81297a683b5c1269002fa38d5"
+    },
+    {
+      "path": "addons/roblox_studio/roblox_terrain_editor.gd",
+      "size": 28970,
+      "sha256": "94ea2153a36890abb9c64b45d5a0bb0ca9eb1ab86ab2c3c177fadabae765cc89"
+    },
+    {
+      "path": "addons/roblox_studio/runtime_obj_loader.gd",
+      "size": 6781,
+      "sha256": "02cccb0cf62262cecdc0fcbbd62c46198020c10f1616f59b42653e39dba5c6f4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_adjust.gd",
+      "size": 4833,
+      "sha256": "bb14804cd9e9447fdfb252161a0a4fce099190fa56ac7446dca469832dd20c8f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_anchor.gd",
+      "size": 2006,
+      "sha256": "006b71ef3ad088dda2a47959ae3839c35aafb992f84a666a842793f7bb813ba1"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_context.gd",
+      "size": 5744,
+      "sha256": "2d97d46d288a43c7b0ed391b042576dd543928c27458a8f262a9491172a7cb55"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_fit.gd",
+      "size": 18960,
+      "sha256": "398360c635f5087b77c34ced573bbc661e9886dabced90529c427fcf989f9343"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_mesh.gd",
+      "size": 8523,
+      "sha256": "e4b205944b49715324b5d70f0b0e432abe4586ce625633b99339d495fb424cd7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_motion.gd",
+      "size": 4949,
+      "sha256": "396fe1e40c90d32932e04f251d5d126e5ab69cb948f53ab0a58159dd8a52d32e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_refit.gd",
+      "size": 6868,
+      "sha256": "55faeb373779dc92aedd82d19f73d81a2a266fda3d90a0ff2f8c8c658e371467"
+    },
+    {
+      "path": "addons/roblox_studio/studio_accessory_select.gd",
+      "size": 18170,
+      "sha256": "30b2160ac7ac97f787863f15e783d8c7d73a835efd13beccb2677d4840c254bb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_action_icons.gd",
+      "size": 3923,
+      "sha256": "700d3795d41cccf64e35fb6c17c891be72323410f657318658ec4df68c5e7dbf"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ai_overlay_contract.gd",
+      "size": 10854,
+      "sha256": "16ae1bc220a0cf06f36901ebb94adccb0183cc142f31f8b7e8211a703d8db09f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ai_overlay_files.gd",
+      "size": 6418,
+      "sha256": "07da6c03efc4219df403ec1eccd12c73b5c9a0d4846f7d1d23ee58a71c9bd671"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ai_planner.gd",
+      "size": 12519,
+      "sha256": "f0202b650ffb195b8620a4f456188100cc7ab00d40c7461e376d66d6e33a9005"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ai_workbench_core.gd",
+      "size": 9211,
+      "sha256": "6f2b7cabdd2d903b143e0643981b46a9e384949c7b7551e5baa2f38990e4b693"
+    },
+    {
+      "path": "addons/roblox_studio/studio_align_commands.gd",
+      "size": 13975,
+      "sha256": "43800475a5f9d125ffa98d5d106e524674bbf35e17fda611736dd961f6b09b37"
+    },
+    {
+      "path": "addons/roblox_studio/studio_animation_draft_clipboard.gd",
+      "size": 5656,
+      "sha256": "967aba9bccb163c222c1334525b1ad52a3a8eadcac256677bcba21ba76c6bda4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_animation_draft_index.gd",
+      "size": 3350,
+      "sha256": "55f7394fcaf82a79f8af21ddce49fd5a7eed9dfebe1d61228f084512d67f6d93"
+    },
+    {
+      "path": "addons/roblox_studio/studio_asset_planner.gd",
+      "size": 2308,
+      "sha256": "3a69351260224cd7c3d54cb2eb5eb31140864a6d879e555aef49f8be95e2e75d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_attachment_move.gd",
+      "size": 7895,
+      "sha256": "ee4acf6b433dcc991292fcd33b145d5d8ebf64f6806ca33728a1f11f3fad3b5f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_attachment_properties.gd",
+      "size": 16288,
+      "sha256": "28ee35b20a38e12d34785df5a0ea966c8ad11859e03eeeb62fcf45b09a034b5f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_avatar_body.gd",
+      "size": 3485,
+      "sha256": "3c860ec6f0fa1023bc0a830d1733ff170b4942730897e628ccf76f00a362c896"
+    },
+    {
+      "path": "addons/roblox_studio/studio_avatar_inspection.gd",
+      "size": 9655,
+      "sha256": "0f9976880bb873967a6e1f13f24c9f29ebbd24b0026a344daab6a49e10c9f723"
+    },
+    {
+      "path": "addons/roblox_studio/studio_avatar_settings.gd",
+      "size": 6596,
+      "sha256": "337b39a77eb2dc69bcbc21be014bdc2e03517ba6c72009b2df7c721746a185f1"
+    },
+    {
+      "path": "addons/roblox_studio/studio_avatar_setup.gd",
+      "size": 2773,
+      "sha256": "873dcef44bb35826593e9d311af77320c18e2bad0d620cef0369c6e309a48b48"
+    },
+    {
+      "path": "addons/roblox_studio/studio_brick_color_editor.gd",
+      "size": 4332,
+      "sha256": "8a530b85ab1fd15550af2eb49cbeefca4ee8cedcc924070791b614cafe470cf4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_camera_fov.gd",
+      "size": 4248,
+      "sha256": "b5efc6180c3b683b0071529b3d7b140d917a544bd8c8fc2316fbaf9611f4b679"
+    },
+    {
+      "path": "addons/roblox_studio/studio_camera_origin.gd",
+      "size": 7050,
+      "sha256": "6615f94d09b91e261b0034d4d861cf24d20b7cd60101639dd3c1bf66ad96c250"
+    },
+    {
+      "path": "addons/roblox_studio/studio_camera_template.gd",
+      "size": 1532,
+      "sha256": "3ed467366afc8fbfed82b60454b09bdfe787b89d28de3752d852814b16affdf6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_chat_alignment.gd",
+      "size": 9181,
+      "sha256": "5ad8caf41771afa328388c33d8f305b8dcdfebf11412c383998844aa5957c059"
+    },
+    {
+      "path": "addons/roblox_studio/studio_chat_window_layout.gd",
+      "size": 1959,
+      "sha256": "a072f1c9416537444eb7e6d82d28545053bdc67447bb1827f248c98a0aec982f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_chat_window_preview.gd",
+      "size": 3870,
+      "sha256": "21a2393c220c02207c8d0277e0a1a936ff04b5ad990f356de440f8baaea6c44f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_chrome_theme.gd",
+      "size": 5203,
+      "sha256": "0e58a291332d2cd4a99373a3f9524084ac94150770c9c054c385d56ce5061539"
+    },
+    {
+      "path": "addons/roblox_studio/studio_class_icons.gd",
+      "size": 13634,
+      "sha256": "908e373de3eea846430b90cdee218d77508504c8a28589c85df3fc12f5c6b9a0"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_curve_view.gd",
+      "size": 7135,
+      "sha256": "92a64289e3b28d1f8d6a85577326d27fd75ca08f54f1ded34b26ca06b386e151"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_dock.gd",
+      "size": 6051,
+      "sha256": "ba05b419a896ac9c34e06377aa9adc271e6ad7cd147db75c9f2035f703de8c18"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_event_track.gd",
+      "size": 7382,
+      "sha256": "60c6eb9d982100a93be24871c00d8ea57b495477aaf165243de2a47a82782c69"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_joint_pick.gd",
+      "size": 3297,
+      "sha256": "3c6ed973baea32cf8959d7a7a002d22fee6b738944024f5f21dfc884e97a888d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_key_menu.gd",
+      "size": 10740,
+      "sha256": "38c646205ca75b625055b17aeeac958e5d47332b83c8f0d62f4c26a6453a3184"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_key_selection.gd",
+      "size": 3606,
+      "sha256": "6ab006b9876691848ab8032d6508c69412fc827e60f097bc847f7243f5ae8c61"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_optimize.gd",
+      "size": 4869,
+      "sha256": "690fa2793891b0052c8881af3b7de6b8bae10a47ee8a321e67d7c5ba59bceb28"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_reduction.gd",
+      "size": 3814,
+      "sha256": "d89f6df7370f687ad1bbff60482f9c4ffa58c8004da77920173c234933354a67"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_rig_picker.gd",
+      "size": 5053,
+      "sha256": "22a391d70aba625ae9b9c4fa78e68b9b92271b0687f284fc309e6cdfa2ae2fa2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_rotation.gd",
+      "size": 11923,
+      "sha256": "7f98a8f6a5200a54a88d6f2d11e8aa8779424069b43130c19b478ee8284ff34e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_timeline.gd",
+      "size": 12825,
+      "sha256": "32c9686f4cfd5ba757bdfbcb52e6046654871e5e43475bc6b239d6ad0af64bbb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_tracks.gd",
+      "size": 9361,
+      "sha256": "5e3da078e0cba82506901c223a6d5190a362f2a2d977cbbb5137623ad5a64c0a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clip_view_end.gd",
+      "size": 4026,
+      "sha256": "7f7b49a473488e225a56e728130d12d55e954c018a6716246930de48b1dc5723"
+    },
+    {
+      "path": "addons/roblox_studio/studio_clipboard_commands.gd",
+      "size": 12214,
+      "sha256": "d999ccb3a8f5127bd15dd5818de7115571e8064517d4371010060a98d95c1869"
+    },
+    {
+      "path": "addons/roblox_studio/studio_color_editor.gd",
+      "size": 5538,
+      "sha256": "0b3cede7d18f1ae320577560392fb9d2d4784a3b366eb3656d9ac0fcad7850d8"
+    },
+    {
+      "path": "addons/roblox_studio/studio_color_grading.gd",
+      "size": 2833,
+      "sha256": "6e2438e7be9ec90b067951bfcd01fa7df499f4b562cd1fd75fd6dcb308c2e9fa"
+    },
+    {
+      "path": "addons/roblox_studio/studio_color_history.gd",
+      "size": 1492,
+      "sha256": "99c3655f04ae2810f4633888a6aecb1749dc4e5087255eb09788a11bfec74c87"
+    },
+    {
+      "path": "addons/roblox_studio/studio_color_paint.gd",
+      "size": 3116,
+      "sha256": "994c78ea4935a9a31dd7535bc26432a71b660c51766633d58db1b922937fb15b"
+    },
+    {
+      "path": "addons/roblox_studio/studio_color_value_history.gd",
+      "size": 1061,
+      "sha256": "7748a704958018e9d27e26f056621a9c5d7963fa5c872049e768c7807713e4ea"
+    },
+    {
+      "path": "addons/roblox_studio/studio_command_bookmarks.gd",
+      "size": 2503,
+      "sha256": "38ab8dc3d1431d9521ea272b8cbce617be3246e963d5567df70a223aefabb7f2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_command_history.gd",
+      "size": 5022,
+      "sha256": "67448bed17c78a1b818636f1fd262c3fab00df3072071a8d75f0def3a65586b2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_command_line.gd",
+      "size": 5338,
+      "sha256": "98bbd5bee1d34f4f07dd265d1881576916270d617defcc271eaba05f89003e5a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_command_state.gd",
+      "size": 6013,
+      "sha256": "001bfedabbf6edc6c7f20bb3f2ac5e3a58fd2cca46043d4e31b2b611b36e65a8"
+    },
+    {
+      "path": "addons/roblox_studio/studio_constraint_commands.gd",
+      "size": 16769,
+      "sha256": "02d9dc781b0722285b0504f73fac6e6c54ebf16f93ea109a4d9a4c09a6481a04"
+    },
+    {
+      "path": "addons/roblox_studio/studio_desktop_assistant.gd",
+      "size": 5037,
+      "sha256": "9071eb3bfeb68086ec4af46d7b6d29666464717140b86c7f33a68a55dccc9e23"
+    },
+    {
+      "path": "addons/roblox_studio/studio_desktop_chrome.gd",
+      "size": 11444,
+      "sha256": "435f140897b56105bb8cb3a57342a51ea7194cea0cd226e195757b9565cd1056"
+    },
+    {
+      "path": "addons/roblox_studio/studio_desktop_footer.gd",
+      "size": 4863,
+      "sha256": "769222ec45a92bae1b8d5b7872402f73ed58827054409b0e9dffbef06fe062d6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_desktop_scale.gd",
+      "size": 1998,
+      "sha256": "b850482c3c9adae73080b998e7d2bdbc0595e6c1853e233908755062ada61cbb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_detached_instance.gd",
+      "size": 1297,
+      "sha256": "9e74e8d43f4f97a0d99a0ba577522b7b33aeb9681b3f0e85e0aa5b3fa009c6f9"
+    },
+    {
+      "path": "addons/roblox_studio/studio_device_preview.gd",
+      "size": 5305,
+      "sha256": "c29b57552119b8930fc73327b90d281d4cf27364329ea3e681b5b98f7c7d02d4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_device_scene.gd",
+      "size": 4803,
+      "sha256": "1cf67f57913c21ef6de2c7538da83308d3016b7a65dc9beb3bf1d4661a968dc7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_document_switcher.gd",
+      "size": 4514,
+      "sha256": "7fd3a768fa99521fd53d23cb76cf7ac6a8c151872cfebfc53cc62c1ee62a75f7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_edit_commands.gd",
+      "size": 17586,
+      "sha256": "b682c774cf1403e271ae671a7239b83c03aa7552a5528be58de7be63327cc33e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_emote_draft_slots.gd",
+      "size": 4193,
+      "sha256": "6b06c29c7a82ea688ba8b37be50e7f867a8b038a4f42b5eab65cfddd37df627c"
+    },
+    {
+      "path": "addons/roblox_studio/studio_explorer_marquee.gd",
+      "size": 5077,
+      "sha256": "1962d1edb19a82daf25848b81c1b22efe4e901cf3ed183e2410df4bb0ebff029"
+    },
+    {
+      "path": "addons/roblox_studio/studio_explorer_obj.gd",
+      "size": 7566,
+      "sha256": "4d6de92b56e9a63cc2c96e480ac01c8483396ec03e10d97ad4890ab1a40b2027"
+    },
+    {
+      "path": "addons/roblox_studio/studio_explorer_order.gd",
+      "size": 7036,
+      "sha256": "cd263e09f4db9a1dbadf8b444b898355a0e1ca8d085b410ce9a83d2e9cd85a26"
+    },
+    {
+      "path": "addons/roblox_studio/studio_explorer_query.gd",
+      "size": 11204,
+      "sha256": "8eccdde3c32812f18905d59221d8d8c679bbaedb755a3c7aa7e8b1e3d394a8f5"
+    },
+    {
+      "path": "addons/roblox_studio/studio_explorer_tag_index.gd",
+      "size": 2863,
+      "sha256": "3c17a37bdde516acabef9bb9555ec57b4535e77b7a2f3fabd5d9e28ec521c543"
+    },
+    {
+      "path": "addons/roblox_studio/studio_extra_prefabs.gd",
+      "size": 22187,
+      "sha256": "0a900c815ee4ad7ebfcf18fc3dbd157b1cbf5a27494dcb9bb824a1829e783da8"
+    },
+    {
+      "path": "addons/roblox_studio/studio_floating_docks.gd",
+      "size": 5073,
+      "sha256": "d324ec62963e1be82a58beeb534df482ea504a34a4d51b017ebb3b0ccf45f374"
+    },
+    {
+      "path": "addons/roblox_studio/studio_frame_group.gd",
+      "size": 10484,
+      "sha256": "e661a37d1a1ebaa4db260675e14ba0fadb6dfcecd0539bdf6fae98c9b7b89eb7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_gameplay_library.gd",
+      "size": 9466,
+      "sha256": "2c1bc3d814d03a48e4d1fe2e03dbfd8cac1304ff86cd8859406cb0063087b460"
+    },
+    {
+      "path": "addons/roblox_studio/studio_grid_guide.gd",
+      "size": 1039,
+      "sha256": "2d7ce1d11d7d8aaaf2f02a98633726f83d0410a80698d17efd8196b02bb6d796"
+    },
+    {
+      "path": "addons/roblox_studio/studio_grid_guide.gdshader",
+      "size": 1045,
+      "sha256": "2563910919acb1a8f639dd80103fbbf59b875a110dd68197e088ed258eb055f4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_group_commands.gd",
+      "size": 10533,
+      "sha256": "96481496d8c6f117d47eddb88843b30fa7a21c1bb15613e53b6310a73624227a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_gui_design.gd",
+      "size": 3329,
+      "sha256": "11d7eb158b330bfc45da231b8fcf9fcb3e76a544dbde29b62b23057c31f84315"
+    },
+    {
+      "path": "addons/roblox_studio/studio_gui_editor.gd",
+      "size": 9735,
+      "sha256": "59f7c9c6e45af828ba06c695f33cd782e3faf139f25357a2b12b8e0c26fd9b8d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_gui_history.gd",
+      "size": 4169,
+      "sha256": "d7385b9d27ecb7358b200edf56250413598b22f9bb6144a7374bdffc2a8c7dad"
+    },
+    {
+      "path": "addons/roblox_studio/studio_gui_properties.gd",
+      "size": 10154,
+      "sha256": "68f351b35f81c47472f49305af7963726de6e1dfcc3699c65036ae3014b85bff"
+    },
+    {
+      "path": "addons/roblox_studio/studio_hex_color_button.gd",
+      "size": 874,
+      "sha256": "084a440d5aebfb0ad1dad55efa904372ebce83f8b81fc8dfdf71faa2fbfdd08d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_hover_outline.gd",
+      "size": 5429,
+      "sha256": "ee436a57381e1abf0d30dc69a1ec9b452e02d9df9fc41ad81d12aeecee818ff1"
+    },
+    {
+      "path": "addons/roblox_studio/studio_image_dialog.gd",
+      "size": 9547,
+      "sha256": "f8ecfba2dc51269db635fb0d6dc3dd63d1265eab7ad5ae740b9c0476fad854f9"
+    },
+    {
+      "path": "addons/roblox_studio/studio_image_file.gd",
+      "size": 8059,
+      "sha256": "80bea974ac4f8893bb0d99e27fb5fc7d30a7091e99b74f6a178cda48a03e18fb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_instance_names.gd",
+      "size": 2053,
+      "sha256": "10320a4e1cd9f6996809c77cc9f49042cff906754a449fe29e60556a6ed0b69f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_layout_state.gd",
+      "size": 10000,
+      "sha256": "ddf9df21279592f9d479efb0313920f8ce7a73155d483f9812439f881952d108"
+    },
+    {
+      "path": "addons/roblox_studio/studio_light_defaults.gd",
+      "size": 6919,
+      "sha256": "1db6d434127790d59b60e377eb6b9d0201f7fc040bc526c9d03ec8d60398a31e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_local_model_insert.gd",
+      "size": 9817,
+      "sha256": "918b843a761017a5b2e37cecb4befa64df4bd6519064d01a5badd009e84dd934"
+    },
+    {
+      "path": "addons/roblox_studio/studio_local_walk.gd",
+      "size": 6598,
+      "sha256": "ae775c2068bed4f553d7379240ad8c1e18405a213505901402ded7f3a71c5a86"
+    },
+    {
+      "path": "addons/roblox_studio/studio_map_audit.gd",
+      "size": 1559,
+      "sha256": "4fec5e6d8352be4af02416571079823442086ede16a70f1a78385636ba26e8af"
+    },
+    {
+      "path": "addons/roblox_studio/studio_material_gallery.gd",
+      "size": 8391,
+      "sha256": "17d94f8178e86fd7f5824ade3d54b5535ee40943015638f9c9a37e40a80b5026"
+    },
+    {
+      "path": "addons/roblox_studio/studio_material_variants.gd",
+      "size": 7605,
+      "sha256": "a3554a184d6f08e1e2279dabd77890773ee98f9d68acb5c8e20ea310293612eb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_metadata_editor.gd",
+      "size": 20806,
+      "sha256": "15e45b84101f9f831e6dfb388b6ce4d919c4b492f40f6e6e20846a3bc5072523"
+    },
+    {
+      "path": "addons/roblox_studio/studio_metadata_history.gd",
+      "size": 3430,
+      "sha256": "56e79fce2d3da0d29eb398f44cafd772e9228778d521fe7a259841f40f44fe77"
+    },
+    {
+      "path": "addons/roblox_studio/studio_mjpeg_writer.gd",
+      "size": 5103,
+      "sha256": "fb98e7e265c83dba1e80971ac6b21e5109d7ff5dcb7685e7f33683fa04449872"
+    },
+    {
+      "path": "addons/roblox_studio/studio_model_pivot.gd",
+      "size": 12286,
+      "sha256": "8807334d6d252d82f64043a62c010a2208b1117e1aeed9fdbd805d08c588cf51"
+    },
+    {
+      "path": "addons/roblox_studio/studio_move_distance.gd",
+      "size": 6972,
+      "sha256": "cb794cd747e336fb3570e83835348ab3778a778cc011216441baf36708041228"
+    },
+    {
+      "path": "addons/roblox_studio/studio_operation_progress.gd",
+      "size": 2377,
+      "sha256": "bea5ffda32a5d2c25d46ae83982678566684482e342c998a3d8ea3b39f91306e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_orientation_indicator.gd",
+      "size": 6845,
+      "sha256": "272ba1fa1a8b6271252cff417c942ab1e2902e783fb87cfb0bdcc6ae27d4c4ae"
+    },
+    {
+      "path": "addons/roblox_studio/studio_output_dock.gd",
+      "size": 13123,
+      "sha256": "d045c53080d7aac0b5f9afc70ac63757bc1bb1df85da1c3648be4179b252cdb8"
+    },
+    {
+      "path": "addons/roblox_studio/studio_palette_switch.gd",
+      "size": 641,
+      "sha256": "ad7ef421fb5289e984aeb62f5df52abd72701a90a056afef4757910ba858165f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_part_geometry.gd",
+      "size": 9149,
+      "sha256": "936646c14e2cac25c5e2d1ba94294e19bd2bc226b008c89a620b20e7cf7f4a8e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_part_placement.gd",
+      "size": 4055,
+      "sha256": "6aa8e4224ef1783d3c9b3380b7c481ed3fc12de5c2a3dd8d943ffaf11fb859d3"
+    },
+    {
+      "path": "addons/roblox_studio/studio_pivot_position_dialog.gd",
+      "size": 3013,
+      "sha256": "355f8ac287303c9d3d97cb85a3b3dcf54a12f29454cb0417f561dd5595d6d70e"
+    },
+    {
+      "path": "addons/roblox_studio/studio_place_templates.gd",
+      "size": 1940,
+      "sha256": "04d3be8a4c748599b817bc692b72ae8e6f6328bdf98c01627e3086d03586e706"
+    },
+    {
+      "path": "addons/roblox_studio/studio_players_settings.gd",
+      "size": 4157,
+      "sha256": "d45bea0ef9b6b9e32efd167f457eb0ec4a962bccaee7ceaca513e7efe045b4a1"
+    },
+    {
+      "path": "addons/roblox_studio/studio_playtest_checkpoint.gd",
+      "size": 8259,
+      "sha256": "498d1cb97de3b168959ac551cd65340c23d514318bc6c997a133d18b49e351b2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_playtest_services.gd",
+      "size": 4790,
+      "sha256": "a1cd9f802e7a0e102a76524d71773036351733658474128115ad15a51e6a511a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_prefab_library.gd",
+      "size": 24612,
+      "sha256": "ff1391afa7f6446fe803fb6cbb17169a8a04fcce003382631763cfbcbe52a4bd"
+    },
+    {
+      "path": "addons/roblox_studio/studio_primitive_icons.gd",
+      "size": 2031,
+      "sha256": "e82c0627061d3b601e0214ff1d0bc4fcfc13415073611ebed30cb513aa758e99"
+    },
+    {
+      "path": "addons/roblox_studio/studio_property_commands.gd",
+      "size": 15327,
+      "sha256": "23cdd950ac7f0eb0a89e78c65218f65171fa19ec0b28c2ef72f4278a12f129f4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_artwork.gd",
+      "size": 2487,
+      "sha256": "879e4e00cb5f5b849f2a90aef2a1ecf9117476b4955930e2f88b8957acf95901"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_assets.gd",
+      "size": 8060,
+      "sha256": "3a6469dbd277d0996f7ced630f44c0f24161cb86a7440fed7fd9f6eb222a07bd"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_controller.gd",
+      "size": 13878,
+      "sha256": "2fc398b679c676098441c206ac383f79d794c5eaa6e2ddd003d0c91687755c46"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_dialog.gd",
+      "size": 21084,
+      "sha256": "2b920eb3ca40b57b254ec7e0ead2954be416ff9208d6fdce04d9a3143d8032e0"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_feedback.gd",
+      "size": 1450,
+      "sha256": "5460ca1cf4deb42b4f54cffcad2efaa8bf6616136ddcd819bf1059f63468d2c4"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_geometry.gd",
+      "size": 7808,
+      "sha256": "58ef53b72cb417750c35f3187e6e8c5d6469674e768c174d3be7f8a4e9fb4cdc"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_mesh_codec.gd",
+      "size": 5445,
+      "sha256": "d23463f5c5732390ea89f1b3ad3d347b250e4b6feeb7aa1cbbac621655e805e6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_picker.gd",
+      "size": 5707,
+      "sha256": "b41177d25a2a58fec2c5bc2e76e409baf776c05cc8a9a8875d8370eb0a48c769"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_pipeline.gd",
+      "size": 9945,
+      "sha256": "6936b6e96ac706480fb7f0b579e9dc3e7bb975f3b8156776217788c39def9405"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_target.gd",
+      "size": 15106,
+      "sha256": "1ba0a8a920a0304cfd035b785842b169100316e3a61a343c77e12addb1ddb7eb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_publish_view.gd",
+      "size": 7940,
+      "sha256": "63b9020559f5a1d8bc72394c9cdf7910b98a358042d354288d5f2a7b09b974ea"
+    },
+    {
+      "path": "addons/roblox_studio/studio_r15_npc_play_preview.gd",
+      "size": 5370,
+      "sha256": "2ba10d186d48c9fc050245f93e2870271e0862fb445167dad7b387a3fa509255"
+    },
+    {
+      "path": "addons/roblox_studio/studio_r6_clip.gd",
+      "size": 15041,
+      "sha256": "765681e0f6381be9c966613a09f9b76e229aff19324240bb37e9d70add0277e6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_r6_clip_editor.gd",
+      "size": 28337,
+      "sha256": "85929012e2cc6925ca2c65f97a252b97af312d3694a7148ba7e3ccf7c067fdaa"
+    },
+    {
+      "path": "addons/roblox_studio/studio_r6_preview.gd",
+      "size": 6183,
+      "sha256": "01a02d7adc1e977ac093afe93aeb048141185fd4806fd5cd2126ca22733a8c0a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rbxl_import_prompt.gd",
+      "size": 4164,
+      "sha256": "bfa7ed05fb8ff8e0606ad4b52332fbfe31e744c1c892a6e0e29ace9df04548f7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rbxl_import_recovery.gd",
+      "size": 6508,
+      "sha256": "d1c492e775d6c8917c8d0d94b9e37b50ce6d5e119884c1066239927043a1e897"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rbxl_recovery_profile.gd",
+      "size": 2314,
+      "sha256": "d7f59b23887c82c765e62fb118113b0460ab3f0976f30b600579e21fd5de0627"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ribbon_bar.gd",
+      "size": 4292,
+      "sha256": "9edc13f4c218c441f862fbf4891a606428c0840742dc68c602d04f2e2b505262"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ribbon_catalog.gd",
+      "size": 11123,
+      "sha256": "e3da7203fb2d523676bf795af9da802e0813784769f1705db56a8f4e77632204"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ribbon_split.gd",
+      "size": 4099,
+      "sha256": "38b34267f3053e68688d44a2991e0d52d8bcfb9ca6a6b7a2ae4cdd9eb718d715"
+    },
+    {
+      "path": "addons/roblox_studio/studio_ribbon_style.gd",
+      "size": 5904,
+      "sha256": "0b0eb42fc39e36e42a905159678903fad14fcad5297cfcfb07b9a6fdbf011b34"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_body_check.gd",
+      "size": 13489,
+      "sha256": "b2fec158e3ccaca64d91fb2c393ac436a1151b31d1148d609944fd2190ab4b16"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_clip_library.gd",
+      "size": 4395,
+      "sha256": "09d05ee750d58501516e1808fd1027e7d6ad05c52a7ff4dc194aec00586dc3d9"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_clothing.gd",
+      "size": 7439,
+      "sha256": "27c6c2a92d39f62f1645be5ddec07b27f17dd9a1ba8f61d6c5d80e8394cd5c04"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_clothing_trial.gd",
+      "size": 6452,
+      "sha256": "73930acc693d7356542e7b0a5b608338f307c08ecf1710ac0f041f5a67694f4d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_compare.gd",
+      "size": 4201,
+      "sha256": "471c9b835e979e62c0cc4a78bd7b23bfae5bd8cb96fa8b385179044925195a7d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_designer.gd",
+      "size": 8021,
+      "sha256": "e9f96339e48d0baca9f663aa8abb6d5ad2e544d009f7ba3b7ab03aa4397ee474"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_emotes.gd",
+      "size": 5102,
+      "sha256": "9e2894e4493c97ec74befaa06a09f63a5db7253c034267f0ba5018508b4793d8"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_extras.gd",
+      "size": 11554,
+      "sha256": "ff0e8718d23be9bf7a6c72bf5a5a7c0a3e67dda06518587d2de641f164a5ad35"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_generator.gd",
+      "size": 11514,
+      "sha256": "2d68e5a8c9bf3e130302b6f6c81ace40a120bfd8ab7a11161972bb8c441495df"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_layout.gd",
+      "size": 3629,
+      "sha256": "039e65700eb6554bbbf0bb677d49b1d29a58f037dc8461cbd0a549165aac822c"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_motion_check.gd",
+      "size": 2942,
+      "sha256": "8e536ec58f7ef7a93027a4ab3af0e2a73be60c5a6c6d20a95e7597ffba73ed84"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_outfit_editor.gd",
+      "size": 9047,
+      "sha256": "6897dc781f319edff7d64a00b5cac87afc6e6e3fab9e57c5e665402116c7db45"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_outfit_history.gd",
+      "size": 7054,
+      "sha256": "6388e94a49dc158ab9138d60bffba4964981e974f20098cab8cd158b28e6704a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_probe.gd",
+      "size": 7253,
+      "sha256": "927f389c4a7842289bda4d9c943a62a9c049cb7b6e4481124097051483cd00a2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_project_trial.gd",
+      "size": 8738,
+      "sha256": "fdea1eba4a3d954db608afa1cebdd254adf22bcf732b5cdc4d6aeac95365e712"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_scale.gd",
+      "size": 8122,
+      "sha256": "33b00b8e8117ac18649bad9639be8bee810d63cdb95363892846083560f4545d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_setup_movement.gd",
+      "size": 6180,
+      "sha256": "994b416d4e89a71ab84e2c34e7527922afe834b35ad549dd2dd9c06123eae712"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_view_controls.gd",
+      "size": 4164,
+      "sha256": "91c5096b119bfa2b00a94a80efa7b79b37a20e5a741f2a84c1676ecf603f8c63"
+    },
+    {
+      "path": "addons/roblox_studio/studio_rig_wardrobe.gd",
+      "size": 8971,
+      "sha256": "93cda0c9fa74cf4186b5c8e74cd9834fb9796af942a2cca84062c5a91b4b7b27"
+    },
+    {
+      "path": "addons/roblox_studio/studio_scale_grip.gd",
+      "size": 4547,
+      "sha256": "485c4d3569fd1579a439457c84c44352465f47ee72c9907558acf7282e830319"
+    },
+    {
+      "path": "addons/roblox_studio/studio_screen_orientation.gd",
+      "size": 7345,
+      "sha256": "c6c127583ae09bb452a084617876d66743647ced14e82faa01b95b4dc4dd5e46"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_context.gd",
+      "size": 5617,
+      "sha256": "8b278826d30adac93bcad56c9fc82b09729e3024be5d3be23446fc62da93118c"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_enabled.gd",
+      "size": 5061,
+      "sha256": "8ab60b2b5e9379ccc4b34459a3d4f64dd5f328eb447455e5b80acca241398126"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_library.gd",
+      "size": 14258,
+      "sha256": "b064b238d00703e5d34a836e4da3dd75ccb63ecf5408032c4cf48260b88ca361"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_recipes.gd",
+      "size": 12691,
+      "sha256": "02d0dfcee55ae4ac1d9dbeae715ddfef649e9f60894aaebc27743c3ba828031f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_search.gd",
+      "size": 6302,
+      "sha256": "de8ec9df44e34f32404b3ba08e290c227cee4a4217ab7900abdbae40b42dae95"
+    },
+    {
+      "path": "addons/roblox_studio/studio_script_title.gd",
+      "size": 936,
+      "sha256": "676d81fd9a820a1f82cb4c582066b57244205716f36be2c21f5490e976ea4d1a"
+    },
+    {
+      "path": "addons/roblox_studio/studio_seed_shop.gd",
+      "size": 8416,
+      "sha256": "55b141ab34b014d138996ee6bbd04edc6e8f0f91235e6bb9223c20650658b581"
+    },
+    {
+      "path": "addons/roblox_studio/studio_select_grip.gd",
+      "size": 2470,
+      "sha256": "2a871ce9cd5b7b08acaf7cb3245eba131764ee543a126f4d80581b78202ca8a0"
+    },
+    {
+      "path": "addons/roblox_studio/studio_selection.gd",
+      "size": 679,
+      "sha256": "a3515d07a6f3f7307c4e2fdb03853cbbc441a97fd418d68aef06100905dac304"
+    },
+    {
+      "path": "addons/roblox_studio/studio_sequence_editor.gd",
+      "size": 9018,
+      "sha256": "0a4838b5cc8f6e305e809e41ef25f4f14644e22b2d987ffbccead7b5de915b6f"
+    },
+    {
+      "path": "addons/roblox_studio/studio_sound_properties.gd",
+      "size": 8273,
+      "sha256": "26cbcb4d7afb2db4aceb5054fb3006a71066cf4e2afd328833ce9889bd754ff6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_sound_speed.gd",
+      "size": 6570,
+      "sha256": "9feb8dfe20207567efa81f531a09a148d84900c9611a00e4355be1b7b19890e7"
+    },
+    {
+      "path": "addons/roblox_studio/studio_starter_movement.gd",
+      "size": 4064,
+      "sha256": "219c0e3c6982a613c34a15099e21750e66451be234597f03810c3567ee03d595"
+    },
+    {
+      "path": "addons/roblox_studio/studio_storage_preview.gd",
+      "size": 5572,
+      "sha256": "409ae25983e350b531b3871b5455bf2c646256a6f4dbbe61d3d221fa1965f4fb"
+    },
+    {
+      "path": "addons/roblox_studio/studio_surface_inspector.gd",
+      "size": 8614,
+      "sha256": "7b2d385d2b2bcd6950a04de9eb5091b3580c6d622476ccc3abd0a393543a4a9d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_surface_preview.gd",
+      "size": 11965,
+      "sha256": "8a390a5c7f3c72dd4247ec9075679bb20313efc7835f0755f69924d92c31478c"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tab_rail.gd",
+      "size": 5084,
+      "sha256": "fafb7ca96575704b9d99c51acbf9db771626c03fb1de7e9484528cd4a42e5ff5"
+    },
+    {
+      "path": "addons/roblox_studio/studio_text_chat.gd",
+      "size": 8575,
+      "sha256": "f3ae26363c7ac0b7c53a2347f3cfb70e009c9bad5542869bc9b9808c57cef350"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tool_activation_clip.gd",
+      "size": 5903,
+      "sha256": "ee0940af9f96bda3e8064165ae9c46f2545a10c4d408bf9144aa0a395af725d6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tool_glyphs.gd",
+      "size": 5366,
+      "sha256": "6dbb3234121785705527b79b676e87436bf3c3abfb05e06961a38a9d2ded4167"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tool_piece_pose.gd",
+      "size": 4400,
+      "sha256": "7c89add3171a81b5522f92b9209e9911c65ff1dcb3bbac86d480fd353f958cc6"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tool_settings.gd",
+      "size": 4653,
+      "sha256": "a86c6a365642f1365eb4683c70a108fe3e5c82bf7a12ce6683e4a44ea9185a7c"
+    },
+    {
+      "path": "addons/roblox_studio/studio_toolbar_editor.gd",
+      "size": 9737,
+      "sha256": "a46d758ed7f3841fc116b5564a03230d1038ea7597e6887bc0de991a3e38047b"
+    },
+    {
+      "path": "addons/roblox_studio/studio_toolbar_options.gd",
+      "size": 13233,
+      "sha256": "b105415c6bc6efc540cae8973295ae06d80246e1adda9053af99d19d14d0b5a2"
+    },
+    {
+      "path": "addons/roblox_studio/studio_tree_commands.gd",
+      "size": 10160,
+      "sha256": "de674a0488e9d37ef3ace53f21a6d9e7b0a8b871c3f4c86c4a18f9f859dcc799"
+    },
+    {
+      "path": "addons/roblox_studio/studio_variant_inspector.gd",
+      "size": 8764,
+      "sha256": "f304485e6efe59875015a8361f372f0a6b6764ce81dac1e08c82aba27e19ecff"
+    },
+    {
+      "path": "addons/roblox_studio/studio_vector_property.gd",
+      "size": 5467,
+      "sha256": "4c337b66c40ed58857237ca88bc2d190cdc067a4a8d7c915aac31a17f3524d8d"
+    },
+    {
+      "path": "addons/roblox_studio/studio_view_options.gd",
+      "size": 5153,
+      "sha256": "dcd893268a1e5210e199e0394289f18c42ef97425b352dd6d188f1a18ac3c019"
+    },
+    {
+      "path": "addons/roblox_studio/studio_view_selector.gd",
+      "size": 4200,
+      "sha256": "72cb687bd7441b019f56e65afacd1f515eecaf35543bb5a6241fde4555867c94"
+    },
+    {
+      "path": "addons/roblox_studio/studio_viewport_capture.gd",
+      "size": 6441,
+      "sha256": "99eb8b4cce87f09182617f67676cd8bb85c6fa85efef8d3555096e278771c458"
+    },
+    {
+      "path": "addons/roblox_studio/studio_viewport_drag.gd",
+      "size": 2938,
+      "sha256": "5f58aabe1e3a2f0edbc93b5af7a584fc3a414fb666cb93dba2f83c9a467a8659"
+    },
+    {
+      "path": "addons/roblox_studio/studio_viewport_selection.gd",
+      "size": 3750,
+      "sha256": "af8c910ba65ff67224f015b15a47833c7fd6aa6c52529177317bb82d92c5b3a5"
+    },
+    {
+      "path": "addons/roblox_studio/studio_workspace_chrome.gd",
+      "size": 15506,
+      "sha256": "328cc5ff0781bea708d4ce69ffe85cd9126129420d244c7dbb113fe7feec3c38"
+    },
+    {
+      "path": "addons/roblox_studio/studio_workspace_physics.gd",
+      "size": 6120,
+      "sha256": "3180d7d992144ad13bf0b962217ffa6f17fe0a6836eda9fe830b3f41e95260f5"
+    },
+    {
+      "path": "addons/roblox_studio/studio_workspace_search.gd",
+      "size": 12994,
+      "sha256": "e2734e7a32aa49fccb717bf806cead5a699ac8521a4e71a0452bd0d111916599"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_axis_arrows.gd",
+      "size": 3836,
+      "sha256": "a1344a03edf807e941a87e761e6ee7e86975e9a82e3476656efa463b5eead0a2"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_biome_editor.gd",
+      "size": 8850,
+      "sha256": "9931a17e3b4d90da167e252045b5ddd7120dd1d795a0b640042f3bba59add5cb"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_biomes.gd",
+      "size": 6866,
+      "sha256": "b25ce969ed2261c710bc3e3a22a5c3d320b8cc407941e098c1cf0f35ee4e8e37"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_brush_adjustment.gd",
+      "size": 2756,
+      "sha256": "4bd08c486c826ce23eb80113f5ae8705ad63e8d0474c4fe163f9e0889c9fd2ac"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_brush_controls.gd",
+      "size": 20097,
+      "sha256": "611c12dded52b30318e9b546d1396c690cdbcc14028720a28804fcc60886f611"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_command_cards.gd",
+      "size": 6072,
+      "sha256": "a2f22d712561e0bb1d603db20794fb3e45aed2872bb253fbe6ed8c9f81a58fe1"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_decoration_properties.gd",
+      "size": 2325,
+      "sha256": "b1f43e4e9564ebeb006b9d5aff97a283bd28ad6e77e7f66eb351f834c9162245"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_editor_dock.gd",
+      "size": 11224,
+      "sha256": "a626eada32b8c654f4a05fd956fdbe3406de7c59bfe5f9cd19f75dc1835d5b94"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_heightmap.gd",
+      "size": 4147,
+      "sha256": "1290c37f2ecd863ce430fd8594a02be552d4ff2f5db4d66eb43c491f1d177523"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_material_properties.gd",
+      "size": 5393,
+      "sha256": "6711c3c20782453d0fc3e81e472038de42149c4ee495b817c23977a2e5241a83"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_material_tiles.gd",
+      "size": 3787,
+      "sha256": "28401b01da09175a5fa943ee27a1cba5b713d0b7c42807b1524d5b01a79e77a8"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_region.gd",
+      "size": 3937,
+      "sha256": "c0e673335a25f3d04748235ed01028440b804cbe6133cd7b71c3b6d852392a73"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_region_panel.gd",
+      "size": 11925,
+      "sha256": "c8a3e8d7419e7c56e6c3117b5b4b19b1c327d674c588ed11c66b16661a320313"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_rotation_rings.gd",
+      "size": 5892,
+      "sha256": "877feaac9daa77d0d99bc4c2aa445924838bb9c538b854304763b726f2436360"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_surface_brush.gd",
+      "size": 6580,
+      "sha256": "1f7fbf92aa9f86d24da52e636682dd3836164da93d0370bc25cc9dca95331c5d"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_swept_brush.gd",
+      "size": 7191,
+      "sha256": "1f9c64ffc981cee9e1a05b478899f997e5afc2607bb6f324240d734b774afdab"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_volume.gd",
+      "size": 19237,
+      "sha256": "fdc13550a72d3c7491a6e333354fc098991a3dff9498a0535623cd8fdf3559de"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_volume_edits.gd",
+      "size": 4451,
+      "sha256": "25d54bf485d92db7c21be949732883a590e6c7595ee3d90d88e9f0e0aa24efc9"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_volume_gizmo.gd",
+      "size": 8985,
+      "sha256": "2c66e066a21f00d03a8765513371ff56c3f194a0c2a3c7b5e8fb97f23fa359cc"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_water_controls.gd",
+      "size": 4097,
+      "sha256": "0f47b908dcc786fb82fda7480323c467f210fd22b5098a883a187dc339e3b45a"
+    },
+    {
+      "path": "addons/roblox_studio/terrain_water_properties.gd",
+      "size": 3653,
+      "sha256": "2c1cd2bcc6a4feff89fcbbadc6f6337c6294b971012ddd8fc70bdae753901c57"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_asset_details.gd",
+      "size": 4064,
+      "sha256": "0f38a789477af71bf776398f8bfbcc8dd6a64804269ed4b2010efb6cfebf4cc4"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_asset_library.gd",
+      "size": 16254,
+      "sha256": "dbdb28686cf90bd36af154fef5552213a35a091e892747201b307f117e714e49"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_cache.gd",
+      "size": 3037,
+      "sha256": "07d8121ea32f7f030ed9b8df9e9f0bd0bd1ad67daa8e94d2b7600c1a3c091760"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_catalog_navigation.gd",
+      "size": 6445,
+      "sha256": "770865095e19afb9838e29eafe6a8bdacc24103ddec4b07d5e1d198d401621ca"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_catalog_page.gd",
+      "size": 4669,
+      "sha256": "c5147668535f71fb5a92832b675073645a7b01fb151abb13b12622d3f430eb39"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_creations_panel.gd",
+      "size": 12211,
+      "sha256": "8f07fde2b4a47f02afbed145742a56785d19198006a42d0d09dedbde922cf0a3"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_filters.gd",
+      "size": 4920,
+      "sha256": "1f5d1bfb26d5b577682be41006dabbb65bc92f10a515c0d9c5a262bb06391103"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_glyph.gd",
+      "size": 2269,
+      "sha256": "676ff59b9711c38fabf42c3b880c4312ac57c0db3eba82ecbc240ea3b2c1cef2"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_library_panel.gd",
+      "size": 27354,
+      "sha256": "b879d406744caa2ecb34ac959b36ec4484ded2c6622729abd9a9bfc1471c670f"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_local_models.gd",
+      "size": 7688,
+      "sha256": "b4d465d33f250e9b7a0a07858649224303fc20463a791cc02e96e3cc37fd7f4c"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_public_model_index.gd",
+      "size": 3427,
+      "sha256": "85fc637750284d87a5753c2b6dde5925d9d8416134bbaf5076da4b948cc92b2b"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_published_models.gd",
+      "size": 8785,
+      "sha256": "847523b8b2da0332915ac7ef7fac5bcc5a323fd1b72d0caa9843ad92ecc7196f"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_script_cloud.gd",
+      "size": 4396,
+      "sha256": "27b29203af3debcd3d86cf82ae0c5b0996848e1c1c57771583c7e2811a06a3a8"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_script_dialog.gd",
+      "size": 7283,
+      "sha256": "44038cfd48afb6f59478e6d38d318842101576a5f4aae95a5945f88b28ffbada"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_script_scene.gd",
+      "size": 3298,
+      "sha256": "886172a342ac901cfd5a237f4dbf0f4dca9b881f6af3645bf4237ea601bf1dab"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_script_store.gd",
+      "size": 8943,
+      "sha256": "8339cfc30d46ce148e4ab87d3f258e66584629c61cb1c1741affbcce61236a15"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_shelf.gd",
+      "size": 1790,
+      "sha256": "be21bc12a936552d1bde547ead692e9e2bb9364ecfd2ec8bbdb3af3e00e17d30"
+    },
+    {
+      "path": "addons/roblox_studio/toolbox_storefront.gd",
+      "size": 6023,
+      "sha256": "0db3f428e44d73ec12517226b16d3561fb28faf2540f17fb61fb6c2fcf581616"
+    },
+    {
+      "path": "autoload/analytics.gd",
+      "size": 1115,
+      "sha256": "62d0cf272776342eaa26e856176b4cc76eaf12f9b79360ec542a562d4444014f"
+    },
+    {
+      "path": "autoload/auth_token_expiry.gd",
+      "size": 1550,
+      "sha256": "0bcb5f15e92888b9e4985df52651abc6a42e0e817382cd91ecf4e4bc204b8027"
+    },
+    {
+      "path": "autoload/character_skins.gd",
+      "size": 10293,
+      "sha256": "b558ac7451737c59329d0d21280ccb39b96414baebaf9af1d0134243589b9e98"
+    },
+    {
+      "path": "autoload/client_network.gd",
+      "size": 137163,
+      "sha256": "e76793907d482fb80b0b174010e3ffe5ac95baf91e072840dd02732981a59a06"
+    },
+    {
+      "path": "autoload/client_preferences.gd",
+      "size": 7907,
+      "sha256": "465707619d7186a1a4627191f00db343edf7cf578e87bd8235dc43fbc5cefc06"
+    },
+    {
+      "path": "autoload/cloud_api.gd",
+      "size": 217282,
+      "sha256": "41e1ab0978d70f0e9b911b38eb57641e1f3136c07dc0b4c9da473b89eb9412b9"
+    },
+    {
+      "path": "autoload/editor_test_server.gd",
+      "size": 8442,
+      "sha256": "eda2b83baeb7638edfc8dae250e5fde6968f36b176ac88babb60b4cdef6f8e92"
+    },
+    {
+      "path": "autoload/game_scene_loader.gd",
+      "size": 14361,
+      "sha256": "b0b7d36da4a0e1e05e2fb9491321cc8bdfabbbcfac0ef5f9593160fdee9a9834"
+    },
+    {
+      "path": "autoload/game_state.gd",
+      "size": 13007,
+      "sha256": "2be15e30572ca32fdad1c7c4bf296d4a5dca86b63b87d386f85d69cef27ced0a"
+    },
+    {
+      "path": "autoload/halloween_event_ui.gd",
+      "size": 9028,
+      "sha256": "023234438cc362dc0f4d6dd7fa4e47bea7652336cab873cc23f42f5190aac544"
+    },
+    {
+      "path": "autoload/imported_place_network.gd",
+      "size": 128913,
+      "sha256": "50fda6873cb38128023959f9e9034779f468d5f2d935f6769c0bc372c8ab076e"
+    },
+    {
+      "path": "autoload/lua_script_engine.gd",
+      "size": 679335,
+      "sha256": "bfed40f0e1c68d6a510354c64dde1f0f273955400e8987af5e67725dd1aaa7f4"
+    },
+    {
+      "path": "autoload/map_manager.gd",
+      "size": 6954,
+      "sha256": "791a5d74fe24786e0a2106ac52c36f0f11b4aa4004c61bacb6a0b13f7a392619"
+    },
+    {
+      "path": "autoload/map_media_stream.gd",
+      "size": 6175,
+      "sha256": "d2322d10c84983aa2872ef745aad07a2dd42d463af988e53f1d479efe3ea9260"
+    },
+    {
+      "path": "autoload/mobile_runtime.gd",
+      "size": 35828,
+      "sha256": "048b2e65fd61191c199dc8d00e14e3eee868b846c1981bdfeccb055090218af2"
+    },
+    {
+      "path": "autoload/roblox_audio_pack.gd",
+      "size": 6657,
+      "sha256": "02953b83204225a0b8d3f6b697606a98ae3f32872f9dded0b1cf3f9599551a81"
+    },
+    {
+      "path": "autoload/teleport_channel.gd",
+      "size": 691,
+      "sha256": "edf99be8028b6e7bc8305c2c5bc89e8742d9aa3cb7edcbf7513852eaba3359ff"
+    },
+    {
+      "path": "autoload/toolbox_asset_service.gd",
+      "size": 8330,
+      "sha256": "a64a00d44fc199fbd8f97e65aed32de5c1498c080cc6b0f562a29104f5874a19"
+    },
+    {
+      "path": "autoload/update_trailer.gd",
+      "size": 12412,
+      "sha256": "29064efb7b8e4d5aefe442b9661dfaf57a0bb209687d3c02a44cafab9425fa3b"
+    },
+    {
+      "path": "autoload/user_session.gd",
+      "size": 34793,
+      "sha256": "8a3329dc6e2217ba4b2cf3a7d2d0a689d422fbc01e3f08f978a5695207e19ee5"
+    },
+    {
+      "path": "autoload/windows_session_vault.gd",
+      "size": 3896,
+      "sha256": "9d5df260fd90f0c7bfd0bdaf153a092997cabaf7a10e998fd3a4d66fce0463cd"
+    },
+    {
+      "path": "launcher/scenes/launcher.tscn",
+      "size": 299,
+      "sha256": "7caab2235ddc7291e80826227ee0f99e1038f6cd8d8d49da03ce2fe394c44141"
+    },
+    {
+      "path": "launcher/scripts/launcher.gd",
+      "size": 85858,
+      "sha256": "e57be6c2ad474ab74552b19ad2fa50cfed174ea04fbc648ea44102e71a4bbd1f"
+    },
+    {
+      "path": "launcher/scripts/seasonal_background.gd",
+      "size": 2178,
+      "sha256": "6d3e42a2d28b7922a2f5aa0e4f87486b78b76dd8e2d51f42ae9517ccaff4f5bb"
+    },
+    {
+      "path": "launcher/scripts/update_instance_guard.gd",
+      "size": 5554,
+      "sha256": "070a10821ded5da5a7c14bf42400a9577f28b229f4025794fee403c16a9a9eda"
+    },
+    {
+      "path": "maps/lost_star/activities.luau",
+      "size": 8260,
+      "sha256": "828c3f7c59886a1f18f53c4492a7afcfd9ef89fa0662ffb4b2504f249eccf5cb"
+    },
+    {
+      "path": "maps/lost_star/aurora.gdshader",
+      "size": 817,
+      "sha256": "1e4da276e026e8686b9aa6aeca066b2d8850386419d7b74993d683a7025a8885"
+    },
+    {
+      "path": "maps/lost_star/fishing_meter.gd",
+      "size": 3617,
+      "sha256": "67804ec34f3c2ecc69d0afcbe9ad4ed9c5007d38cfaa6cfa0f82ad34d75980b1"
+    },
+    {
+      "path": "maps/lost_star/hud.gd",
+      "size": 48476,
+      "sha256": "e45af2cf8af5bdfe79ef57592bd9c729eb00d66a2c7feab23864822126aec7cf"
+    },
+    {
+      "path": "maps/lost_star/layout.gd",
+      "size": 14728,
+      "sha256": "e78476308c9dce33d72a07af67336275bb3e9e41594d639676624fb6b2407d15"
+    },
+    {
+      "path": "maps/lost_star/place.gd",
+      "size": 2850,
+      "sha256": "362210fb1748ade6c306a4e6ed324fa219433a4d60607ad844b7cef0d6d44971"
+    },
+    {
+      "path": "maps/lost_star/progress.luau",
+      "size": 3694,
+      "sha256": "dc719a658d917b519309e6cf61079c7282b42d15ec86c98791b8e24dff99993c"
+    },
+    {
+      "path": "maps/lost_star/session.gd",
+      "size": 12967,
+      "sha256": "164c71f05bb715cb5b8bcf124b4cb99ea3f6b0001f8a4f783ee113c12ba103aa"
+    },
+    {
+      "path": "maps/lost_star/sled.gd",
+      "size": 3317,
+      "sha256": "c8c85a6f04d171c4d2bfbdcba5b6ef980abac18086d06d3a47d6c64c924e5fea"
+    },
+    {
+      "path": "maps/lost_star/spawn_cover.gd",
+      "size": 1886,
+      "sha256": "3f06e68469bbb5bea11c590e8594fce9c267bcdd01e79acee3d82b4abc4b799e"
+    },
+    {
+      "path": "maps/lost_star/story.luau",
+      "size": 10121,
+      "sha256": "089c3bf51b16d9933bb692953827e529983b661acde0777bf475eca4c98d8875"
+    },
+    {
+      "path": "maps/templates/obby1/obby1.tscn",
+      "size": 354,
+      "sha256": "fe0e39bbe60b23e240dd634e5dc7d8af5ef7d76bdc3e5d29cd1dde93908bc557"
+    },
+    {
+      "path": "maps/templates/obby2/obby2.tscn",
+      "size": 355,
+      "sha256": "cb85a3c3b3b881b9818de5c35c12654ca830a11cf256343f78f68605b3688af5"
+    },
+    {
+      "path": "maps/templates/obby_setup.gd",
+      "size": 471,
+      "sha256": "2360fe18185634edfc7bd0e7b531db5624b04b984614ddf4a897c22d6db99bc1"
+    },
+    {
+      "path": "maps/winterfest/audio.gd",
+      "size": 2820,
+      "sha256": "3d44356f34a533abf807995813ac6641f5c4cfa380bae02be8ea70e180bae251"
+    },
+    {
+      "path": "maps/winterfest/channel.gd",
+      "size": 6619,
+      "sha256": "9b5c31ba1448c0e804e57b1b692011c29f071510d5c7e94c0e3a32e8477d40ff"
+    },
+    {
+      "path": "maps/winterfest/evening.gdshader",
+      "size": 1987,
+      "sha256": "faf83f526a52d221a9050798498703573dda056208747f523f0f43ac6b185406"
+    },
+    {
+      "path": "maps/winterfest/flame.gdshader",
+      "size": 800,
+      "sha256": "d2458bc95050b57ed1e672af6175e49cd8312a4ecff7ed60d51e08b98905d276"
+    },
+    {
+      "path": "maps/winterfest/hud.gd",
+      "size": 17178,
+      "sha256": "ce8750e691dc062f79ce123218270b256862058d403f2187fff161e178be539f"
+    },
+    {
+      "path": "maps/winterfest/layout.gd",
+      "size": 6813,
+      "sha256": "e186ab4593f6d3b02e655ded376a1806c66d9e5d3e970db81f577ae04702bd9b"
+    },
+    {
+      "path": "maps/winterfest/lobby_theme.gd",
+      "size": 2398,
+      "sha256": "a83bf06acde31aa5336f0a9331e0ac2ef3064bd2098499ad54503d38a3227072"
+    },
+    {
+      "path": "maps/winterfest/menu.gd",
+      "size": 6861,
+      "sha256": "52c4f3ec3e0cd39ff9ae5e0f863010dd97758915345b9de614af987a161354cd"
+    },
+    {
+      "path": "maps/winterfest/rounds.luau",
+      "size": 7548,
+      "sha256": "f9e62f90ca1f4429381603f5c71abbb664188ae2f90812edbf679487d2db9a2d"
+    },
+    {
+      "path": "maps/winterfest/session.gd",
+      "size": 6825,
+      "sha256": "f69f24ee2f77ff604680d0443702548c79999ab0bb466195ad95c8cc6fb927ea"
+    },
+    {
+      "path": "maps/winterfest/snow_effect.gd",
+      "size": 1758,
+      "sha256": "7c8b306f963605b6ecbd084a51e7b78c7f2065f6f6a21cb65861dec71a4f8971"
+    },
+    {
+      "path": "maps/winterfest/village.gd",
+      "size": 59722,
+      "sha256": "3664d1ea53fd978773ae3c10ed4ecedabaece0c9f72f634507d359854cb96ba5"
+    },
+    {
+      "path": "maps/winterfest/village.tscn",
+      "size": 176,
+      "sha256": "fc2d17332095fc8b3cc8cbd80da29a41d7247829c3d546e881c8a8f6802169fd"
+    },
+    {
+      "path": "maps/winterfest/welcome.gd",
+      "size": 9651,
+      "sha256": "b8e7d100cd917b719fdef23969d2cb0f2ed75fc03095b5cf4c36f8ba51888984"
+    },
+    {
+      "path": "native/luau_bridge/compat/bobux_luau_compat.cpp",
+      "size": 6228,
+      "sha256": "da0f2b12f2afa7402472dd5ad26e37fc0041492a75bd6ef40fbb3ca4befa7159"
+    },
+    {
+      "path": "native/luau_bridge/compat/bobux_luau_compat.h",
+      "size": 1693,
+      "sha256": "1090cc31a836cc00dc9ba5c76e8792a0ef4206abdf01d7250ab345178d41b927"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua/lauxlib.h",
+      "size": 46,
+      "sha256": "43877b09f872f1c9efb98d9deb56be65925db6dea9218ce305c334dd48c6c2a0"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua/lua.h",
+      "size": 46,
+      "sha256": "43877b09f872f1c9efb98d9deb56be65925db6dea9218ce305c334dd48c6c2a0"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua/lua.hpp",
+      "size": 46,
+      "sha256": "43877b09f872f1c9efb98d9deb56be65925db6dea9218ce305c334dd48c6c2a0"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua/lualib.h",
+      "size": 46,
+      "sha256": "43877b09f872f1c9efb98d9deb56be65925db6dea9218ce305c334dd48c6c2a0"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua_libraries.cpp",
+      "size": 1016,
+      "sha256": "bbfd662c43c2b4d37bf067d7396d5e6301496610d9ef9508bbaacb37fbf20ef7"
+    },
+    {
+      "path": "native/luau_bridge/compat/lua_libraries.h",
+      "size": 218,
+      "sha256": "6bb25433723f98c76ffdb0a3edf7d3c6b9a5aa90fb6812439762bf38753bef63"
+    },
+    {
+      "path": "native/luau_bridge/compat/vector_library.cpp",
+      "size": 2611,
+      "sha256": "d06cf01bd027ff36d2b35834c5c6f7945865445ff9c20e3499824351dd381aba"
+    },
+    {
+      "path": "native/luau_bridge/register_types.cpp",
+      "size": 1834,
+      "sha256": "950ec7e7834e38b9624442abae6ebfe59f16349867c742bff8b9f8bfaaa86175"
+    },
+    {
+      "path": "native/luau_bridge/register_types.h",
+      "size": 355,
+      "sha256": "39128b54c62c08ac9c5e3a26efcd3dc0b3ac232b2bcb6bb347bbedd61ce3380b"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/bobuxClassDB.cpp",
+      "size": 889,
+      "sha256": "c021c0cee627f8665dcc51615444593b0097942a7479c3800c400b52a23ab4bf"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/bobuxClassDB.h",
+      "size": 375,
+      "sha256": "77a7d504dfb399208a9c29410a742e578e5aea887b2d907c3557b9744faf832e"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/bobuxMapReader.cpp",
+      "size": 4399,
+      "sha256": "2963a92c1e7ccd5cbc4578c44203292a40f1dfcd79cdf64ca86e163379fe2db6"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/bobuxMapReader.h",
+      "size": 365,
+      "sha256": "645d3aa8d03e6789e9e1fec845225dacb930e05b03aebcd03738412007ccc6c1"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaAPI.cpp",
+      "size": 24771,
+      "sha256": "3d34a000d0587dfe0eda68dcfb615168b6c5afc1bdc024877da8996c9280dde8"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaAPI.h",
+      "size": 5684,
+      "sha256": "2e25568580e1432a51fc7e5e4a40798c37c43223b09f15edf9b0cdb60c558740"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaByteString.cpp",
+      "size": 2313,
+      "sha256": "9dc11328dbd88fb02e872371bf8cdc368f080af79069385b839fe7d85b0f0557"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaByteString.h",
+      "size": 748,
+      "sha256": "b3b80161f09954b57178e180d4d2ff38f80e63952c0c6a3a5687696ab59371c9"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCallable.cpp",
+      "size": 4022,
+      "sha256": "b050105730e613a5c260d61f316ffb672deba8cfb40a8a66f866fcdcc3415b66"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCallable.h",
+      "size": 1475,
+      "sha256": "e83a3c1a1e69fda30495202dddb9f57adc2e31e09ef6105913d10cb44e498870"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCallableExtra.cpp",
+      "size": 6918,
+      "sha256": "9a45506b2f2d3af84c4961935f1cb838c4ff2106ca9ece3def52e0c344d31238"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCallableExtra.h",
+      "size": 1063,
+      "sha256": "5d8a3cc4b9bec7947cbf0520b0efc13d9ab037870ea0bc9d6eca1b40e8054bc7"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCoroutine.cpp",
+      "size": 15196,
+      "sha256": "4e2db11269e7eed441f426aeca1871e1d8aa1b9548231af0846822497248f948"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaCoroutine.h",
+      "size": 1963,
+      "sha256": "302067860f0e3a4e485f3dc238ee3c98537379914c8095052491e12bac05cf96"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaError.cpp",
+      "size": 1737,
+      "sha256": "576ac708c77132b2d23c872583053f932d14a3045bc2d41bcf80bb45bc257c8e"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaError.h",
+      "size": 999,
+      "sha256": "f631eda5034d9ab931257e1305987f5527ce3a6e563f035fa8dcdd5f89fdf407"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaFunctionRef.cpp",
+      "size": 2688,
+      "sha256": "7dc057c365c94851472fecbe2ba4a85d34687906a2f3359d34b3c0d33397729d"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaFunctionRef.h",
+      "size": 797,
+      "sha256": "f6ce73d6ef3f0ee2d7113ef157a2e304132c05329d5665cafefd9110cd2c9b6c"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaObjectMetatable.cpp",
+      "size": 11589,
+      "sha256": "90b0f900e2cf5e83548f1c71d4086c375d38c92992a4f3925778e0ca6cfc1abb"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaObjectMetatable.h",
+      "size": 5668,
+      "sha256": "b08b31c3fd7f6bcdb9724fccb9c7aa6f4b8fbcc695d3a1a087c76c6c82feedce"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaTuple.cpp",
+      "size": 1622,
+      "sha256": "f230c30d25841c42097a0144250f3cfc5e93f168776c5aac9cfa734d5bc19d74"
+    },
+    {
+      "path": "native/luau_bridge/src/classes/luaTuple.h",
+      "size": 742,
+      "sha256": "7dad10a8b7778c2b24b8d7d0703a4f59ec38c908b0ed712624c9570b83b95c09"
+    },
+    {
+      "path": "native/luau_bridge/src/luaState.cpp",
+      "size": 36138,
+      "sha256": "1caaa1ad92d577812af775728b2795508cf00c5c84361a448935dcea85e83c5e"
+    },
+    {
+      "path": "native/luau_bridge/src/luaState.h",
+      "size": 2729,
+      "sha256": "df075903d23b866b9a7baf0e632ceb9894b65ca97ad776b58d15514896f3d470"
+    },
+    {
+      "path": "native/luau_bridge/src/metatables.cpp",
+      "size": 41938,
+      "sha256": "67c6f774e349fdd2d3cc953b840f6e93ae46560676ea2ae9810b265ee0deb052"
+    },
+    {
+      "path": "native/luau_bridge/src/util.h",
+      "size": 277,
+      "sha256": "00fc018054be74de4efa858f62defbcd68ba51395070f558b7a10f784e5b2acb"
+    },
+    {
+      "path": "scripts/avatar/appearance_ticket.gd",
+      "size": 6596,
+      "sha256": "70b760e35b1ad7f577492143484fb2156a9966ba091d1b993307cc5aa09f6881"
+    },
+    {
+      "path": "scripts/avatar/avatar_template_processor.gd",
+      "size": 9706,
+      "sha256": "ddd122742925956ca8252efe9a716f4ad29776ccaa86150dd52fcabff511e01a"
+    },
+    {
+      "path": "scripts/avatar/character_skin_catalog.gd",
+      "size": 2221,
+      "sha256": "9e53470eb35c3de2d0890abbacf39e11a6ab4d613d4786507bf31f2cd5818915"
+    },
+    {
+      "path": "scripts/avatar/skins/rem_drape.gd",
+      "size": 3960,
+      "sha256": "7dd339032e14c2a81f25f5e410e3ced1576826f5c24704166435798d3f415bee"
+    },
+    {
+      "path": "scripts/avatar/skins/rem_tears.gd",
+      "size": 15420,
+      "sha256": "93fdf2aae33c278e8c29677050725ffaf21645c40473fffb17c29fd5887034bb"
+    },
+    {
+      "path": "scripts/avatar/skins/rem_water.gdshader",
+      "size": 1361,
+      "sha256": "55359ae4d6952fa74f0b8966414db6d7ac26454ddc69316699c09dd6180adb51"
+    },
+    {
+      "path": "scripts/avatar/skins/skeletal_animation_driver.gd",
+      "size": 5413,
+      "sha256": "e46dd4f454eb809328602794bafd06cde7d3e26a18c63d55cb68cf3ea12423c1"
+    },
+    {
+      "path": "scripts/avatar/skins/skeletal_foot_placement.gd",
+      "size": 5423,
+      "sha256": "bf3557efc1349b88031eb71b673bd3204b90973371ca82033d52bd2819205f64"
+    },
+    {
+      "path": "scripts/avatar/skins/skeletal_locomotion.gd",
+      "size": 1187,
+      "sha256": "ef45f01be677850fd20fff65a1ab12d4d2a97296b91afdb4054942fd1a10316b"
+    },
+    {
+      "path": "scripts/avatar/skins/skeletal_secondary_motion.gd",
+      "size": 17704,
+      "sha256": "0cf2330d35cbadfd1edad88cd0067194ea900f68707dce1dd660c1b8093bb4f0"
+    },
+    {
+      "path": "scripts/avatar/skins/skeletal_skin_resources.gd",
+      "size": 5621,
+      "sha256": "8270b483e31e436a4c783b1fd0f654f454c2a9e9086f0281f9c4add9364839d9"
+    },
+    {
+      "path": "scripts/client_release_profile.gd",
+      "size": 2818,
+      "sha256": "30de522fe13fa4971124b9bed88e5b3cda1c57c4f992650b358a83d61e72dbaa"
+    },
+    {
+      "path": "scripts/creation_hub/accessory_fit_tools.gd",
+      "size": 14074,
+      "sha256": "d177ca0225755c1898502ba7e93d39dcd4a66565f6e5c6e76f518b234ec40714"
+    },
+    {
+      "path": "scripts/creation_hub/accessory_source.gd",
+      "size": 4262,
+      "sha256": "536ecb9211527f419ab105007c3c06cfa88393e86f3125e093851c3330d0fa20"
+    },
+    {
+      "path": "scripts/creation_hub/avatar_workshop.gd",
+      "size": 11684,
+      "sha256": "d4f8a0add273586e8fbeaec526dc475d36cb2b9c9858cd4c165f5c0076c67c2d"
+    },
+    {
+      "path": "scripts/creation_hub/canonical_model.gd",
+      "size": 2750,
+      "sha256": "3b34ee3f4477461572a23f3dabfe7fcbd8271e9917ac665efd09ca27b25d8939"
+    },
+    {
+      "path": "scripts/creation_hub/creation_hub.gd",
+      "size": 37536,
+      "sha256": "024987e0e7189398020131227d88b5ddb9b7a159acceac3d1c0eae8859a37d3e"
+    },
+    {
+      "path": "scripts/creation_hub/creator_drafts.gd",
+      "size": 10058,
+      "sha256": "1035c63d3f73b38b64483191107f625453f3a7f310aad5f8e47300a7248da01b"
+    },
+    {
+      "path": "scripts/creation_hub/creator_library.gd",
+      "size": 16183,
+      "sha256": "46f8f5d3a58a1ec1085a40df237309c3fe3e97b79f938bff5de57f6169cd7e1f"
+    },
+    {
+      "path": "scripts/creation_hub/creator_selection.gd",
+      "size": 9319,
+      "sha256": "82938a26416c7c1fd382a467ecd7448c62a80edc4bf75591620d0ca9357f04ab"
+    },
+    {
+      "path": "scripts/creation_hub/develop_guide.gd",
+      "size": 2381,
+      "sha256": "9576137714ff8316187732fbf5646a6701f97ca731693829742fba036dfcb093"
+    },
+    {
+      "path": "scripts/creation_hub/develop_projects.gd",
+      "size": 9607,
+      "sha256": "231821118b96d886349e96a06bcfb9edb5c313cc6e51b0a41b0e79d45db2725a"
+    },
+    {
+      "path": "scripts/creation_hub/develop_templates.gd",
+      "size": 6429,
+      "sha256": "dfca89594beecfe9e3de1946a9a10796bb0147b6e35d6027714d4feeb143a645"
+    },
+    {
+      "path": "scripts/creation_hub/develop_ui.gd",
+      "size": 5508,
+      "sha256": "dc7d8778ce1adcdf177dc6f570e052262d93a4246432411f8fc839a5ea8e5645"
+    },
+    {
+      "path": "scripts/creation_hub/studio_guide_data.gd",
+      "size": 22509,
+      "sha256": "5a05a9825a4e10a42eb9b0c8bf58c5d07095598c74b8bccd79ec120356a20386"
+    },
+    {
+      "path": "scripts/creation_hub/template_art.gd",
+      "size": 2917,
+      "sha256": "0062fb553ab5bd8373abfc3733e1b766ffedfc9b59a5260f51595d6559869a31"
+    },
+    {
+      "path": "scripts/creation_hub/workshop_sources.gd",
+      "size": 11042,
+      "sha256": "9d6a93da8588ac36aab46a281852ccbabbd8a24b143d6d7396e78800d7156999"
+    },
+    {
+      "path": "scripts/lobby/account_badges.gd",
+      "size": 2080,
+      "sha256": "67f72cd82f986ae95f157f195b0e536d5a02cd06a86548c53738e31c54249dc1"
+    },
+    {
+      "path": "scripts/lobby/avatar_ui.gd",
+      "size": 86946,
+      "sha256": "77fd7583d0b9298d9466412ac0caccf947a55b83408825b6c95d7561091d27b5"
+    },
+    {
+      "path": "scripts/lobby/boblox_shop.gd",
+      "size": 35592,
+      "sha256": "ea4b533fb7f245c9ac7f4f53e0bf0c64fc26ec1ec37714646242c5a033749973"
+    },
+    {
+      "path": "scripts/lobby/catalog_builder.gd",
+      "size": 40924,
+      "sha256": "14f12659d3670cf79fb9dda72a05d67a9c806eb8f9f522cd26ed1e41679d8666"
+    },
+    {
+      "path": "scripts/lobby/catalog_thumbnail_renderer.gd",
+      "size": 22625,
+      "sha256": "5c70b02b5c5d1759950b7a8c71d52e02c005427eb18fea1cbc741cbfa5d50547"
+    },
+    {
+      "path": "scripts/lobby/catalog_virtual_grid.gd",
+      "size": 8139,
+      "sha256": "143818a0747601ef8b8558fa093934496cecf6be2ed401bc42af7297f7c2c62f"
+    },
+    {
+      "path": "scripts/lobby/client_settings.gd",
+      "size": 7816,
+      "sha256": "d1d48f3970fb0997ed3c82a159fa973eb51a672bbb0b2e64fca1394003922303"
+    },
+    {
+      "path": "scripts/lobby/founder_reward.gd",
+      "size": 6129,
+      "sha256": "1140e1c6029245efa105d8708df81b6aed51a8196ea8409025fc85db02201a96"
+    },
+    {
+      "path": "scripts/lobby/friends_builder.gd",
+      "size": 77951,
+      "sha256": "3bbd858b3781ffd37375e6e215cda9972a08ee915ec93336f6db4f1d2cb7b4e6"
+    },
+    {
+      "path": "scripts/lobby/friends_messages.gd",
+      "size": 29541,
+      "sha256": "db46ae670cd6d94fe5fb523893388aee98a8d6546e3f949af933002d7605e662"
+    },
+    {
+      "path": "scripts/lobby/game_details_builder.gd",
+      "size": 9606,
+      "sha256": "2d87b99871450c47750eaafb1e4c8dd4c1e0761b776ddd3d14d5b2e42d96646a"
+    },
+    {
+      "path": "scripts/lobby/game_rating_bar.gd",
+      "size": 1595,
+      "sha256": "015ead986c3d75c17631e8621db10a1ab94c9da2c3caf8eebd9e3343d19e49b3"
+    },
+    {
+      "path": "scripts/lobby/games_builder.gd",
+      "size": 8410,
+      "sha256": "f63f8c2b9c109b5209f8af4f0c1ab0d34aeef5014ccf6c464997a0822fc0e843"
+    },
+    {
+      "path": "scripts/lobby/legends_character.gd",
+      "size": 5589,
+      "sha256": "9a99086caf98482d27462e1b6cd33ee1fb7f3549a5431b220b94a5a88b9871ae"
+    },
+    {
+      "path": "scripts/lobby/lobby.gd",
+      "size": 513580,
+      "sha256": "5d9c87e85efa78c862460d674426d3102f91d1c9fc1d0c4b235dbd4ec793a6e0"
+    },
+    {
+      "path": "scripts/lobby/lobby_chrome.gd",
+      "size": 8230,
+      "sha256": "2a6f6fe670e0b91f9d4ca3c52112d9ae0a1138d4d99093aa51205f4d92dc7f56"
+    },
+    {
+      "path": "scripts/lobby/lobby_styler.gd",
+      "size": 9053,
+      "sha256": "3584e384e258e837ea1800596cb432cc0d02a60eb941210494631a5024c0dc10"
+    },
+    {
+      "path": "scripts/lobby/mobile_studio.gd",
+      "size": 3966,
+      "sha256": "da18f30354cd565f46f67427f866aaf49950cfb1b3cf14f1863812f389dba68c"
+    },
+    {
+      "path": "scripts/lobby/profile_builder.gd",
+      "size": 12415,
+      "sha256": "842b9c2fcdd933db4771794c71b2f277e834d63dc919d100bc994036049c774d"
+    },
+    {
+      "path": "scripts/lobby/roblox_legends_panel.gd",
+      "size": 6714,
+      "sha256": "84b676778b0545c70b665a608797e19074ce2a9492a6368dbc75935a99759ff8"
+    },
+    {
+      "path": "scripts/lobby/rust_demo_banner.gd",
+      "size": 5642,
+      "sha256": "e0cbcd257bacee07b3751d5ba65ac1f888420dda8ef2d0a55b2ba7037d8a3593"
+    },
+    {
+      "path": "scripts/lobby/studio_start_page.gd",
+      "size": 10659,
+      "sha256": "690617549d736357fb0cfdca6e26b573ca0665cec2a4a75e2378f49268881410"
+    },
+    {
+      "path": "scripts/login/login.gd",
+      "size": 20355,
+      "sha256": "2e5da96ddfdf32f2925575b85c248a721d0c57cc67e7ede3f769c971772f974b"
+    },
+    {
+      "path": "scripts/login/login_failure_text.gd",
+      "size": 3300,
+      "sha256": "c74612dadcc669d83333bc29d4c9adf7294f7188e9c5f1dcc08d19f64a056de6"
+    },
+    {
+      "path": "scripts/login/mobile_update.gd",
+      "size": 2621,
+      "sha256": "e73b03a9a6109a00269d46de6cd76d2cfcf554172d2a67cddb64b4fa75f07960"
+    },
+    {
+      "path": "scripts/login/winter_screen.gd",
+      "size": 3514,
+      "sha256": "387dde372db6958b6a216dc4a0ef71e5f31a66387d0054e4c3d88a3af53561d5"
+    },
+    {
+      "path": "scripts/main/chat.gd",
+      "size": 25055,
+      "sha256": "bc5cea523818e53c264a26492ab184b20f6e4b89bd5982a69d3688f0c8d69c88"
+    },
+    {
+      "path": "scripts/main/main.gd",
+      "size": 416365,
+      "sha256": "1cfb77ad6c9c473925ab46ee20e22b160e940558556d7d47d7b02a2bc9aa6216"
+    },
+    {
+      "path": "scripts/main/tool_damage_protocol.gd",
+      "size": 385,
+      "sha256": "eaad127cd783e0ad47c33471987f9778937d0fa4fc75198535c8ba40a5dadf8c"
+    },
+    {
+      "path": "scripts/model_editor/model_axis_guide.gd",
+      "size": 4006,
+      "sha256": "eb78984566e2cde69882eb1bf83050c42332d7ac70dceea39a65b20c5af58d74"
+    },
+    {
+      "path": "scripts/model_editor/model_axis_tools.gd",
+      "size": 10847,
+      "sha256": "030a399652949583923d31590ca4c6290b405055e3a8f9dad4c5a4a82deae6fc"
+    },
+    {
+      "path": "scripts/model_editor/model_edit_history.gd",
+      "size": 4870,
+      "sha256": "0c37f873f05a91b1538529ad13eea5b6ab90548da480ddf08d7aa63e5f41114e"
+    },
+    {
+      "path": "scripts/model_editor/model_editor.gd",
+      "size": 76117,
+      "sha256": "3bc42256f2c1a7f4df41026e8cb2df2dc018750ecce554b87f7269c5b6cfe181"
+    },
+    {
+      "path": "scripts/model_editor/model_review.gd",
+      "size": 3857,
+      "sha256": "82edc35e2460fd837ba8be84d88d356f13c040ae0cc802af216e0e3e78390f8d"
+    },
+    {
+      "path": "scripts/place_editor/legacy_studio.gd",
+      "size": 160842,
+      "sha256": "e0856b8279aa9caeb647c60680d856a22ef4e8bcedcd7aa7762c6a7bc473e7b9"
+    },
+    {
+      "path": "scripts/place_editor/studio.gd",
+      "size": 79340,
+      "sha256": "1b86aa0bb551352f1e12640837f081925ade8c4228a2dd2f2713c4a8614765ab"
+    },
+    {
+      "path": "scripts/place_editor/studio/ai_actions.gd",
+      "size": 20154,
+      "sha256": "d745f5a50ceb644767c0dea61ce137d854f3ce94fd9c439c43f138e6c472672b"
+    },
+    {
+      "path": "scripts/place_editor/studio/ai_components.gd",
+      "size": 10600,
+      "sha256": "7a420bd962a9f7feef8dd0933e462d81ea5395165483fd4c9c9b8d34168820b0"
+    },
+    {
+      "path": "scripts/place_editor/studio/ai_panel.gd",
+      "size": 17441,
+      "sha256": "d114834a7a6ba44777917217379b16c4cf2d1bde685129e58716bc93c3db0689"
+    },
+    {
+      "path": "scripts/place_editor/studio/ai_workbench_local.gd",
+      "size": 19134,
+      "sha256": "f6ac7effba6adee604256edd365de034b026c9c9b0a388967ec47ff2377c3fe8"
+    },
+    {
+      "path": "scripts/place_editor/studio/appearance.gd",
+      "size": 5700,
+      "sha256": "31e3de8f52192a357f0c05b0dabb20ff69e4b16ed330d581de5f7fbf585e5520"
+    },
+    {
+      "path": "scripts/place_editor/studio/asset_covers.gd",
+      "size": 4035,
+      "sha256": "69b5cb81adeae88f208e71a282f311dbb76a1260d47fec2a261090cba235f3df"
+    },
+    {
+      "path": "scripts/place_editor/studio/asset_inventory.gd",
+      "size": 6981,
+      "sha256": "3b9411abbcd1dca0bfbf2c6aa030e61f8a34733a61afb455ffee31961fb54d31"
+    },
+    {
+      "path": "scripts/place_editor/studio/asset_manager.gd",
+      "size": 17855,
+      "sha256": "2296582867593df7679aa2c36ddf7935f2a4779720e22ab22eab73f0120f07dd"
+    },
+    {
+      "path": "scripts/place_editor/studio/asset_results.gd",
+      "size": 7331,
+      "sha256": "2cd87cd9f8413e64a00b0b4eb27098b0f5290492b02ad3d8d8294e9159410d91"
+    },
+    {
+      "path": "scripts/place_editor/studio/atmosphere.gd",
+      "size": 14088,
+      "sha256": "d5f01715d1d6068b7328db8131baaebe206afbaf935525dcd6ca0f835819d73f"
+    },
+    {
+      "path": "scripts/place_editor/studio/authoring.gd",
+      "size": 18202,
+      "sha256": "b6391042b30e61e8f55ed8f78e3f8a751a37992cf8d4d006fd83a38b31681093"
+    },
+    {
+      "path": "scripts/place_editor/studio/block_colors.gd",
+      "size": 5970,
+      "sha256": "534941e15d4ad309e27de3ac00675108229d6f0958f29f9d8fc5c4686474914f"
+    },
+    {
+      "path": "scripts/place_editor/studio/console.gd",
+      "size": 7225,
+      "sha256": "368d8951b6d621fe5a5073deaa098423959a409b4c75e28186fd3c89a910125a"
+    },
+    {
+      "path": "scripts/place_editor/studio/controller.gd",
+      "size": 315,
+      "sha256": "46a5bb626d81123343c3302a0400712cdf1dd7481cddfeb2c39f4617586c4e3b"
+    },
+    {
+      "path": "scripts/place_editor/studio/documents.gd",
+      "size": 11990,
+      "sha256": "003bf2f2330a3b009479cdf7019b33a71d0776ff68647529f374dd02d2d7aac8"
+    },
+    {
+      "path": "scripts/place_editor/studio/edit_history.gd",
+      "size": 22990,
+      "sha256": "1a35d3c2a15d7626e0caf790c3baa0af49426ce77a3c26bf39f2a8836ed9d6a8"
+    },
+    {
+      "path": "scripts/place_editor/studio/explorer_dock.gd",
+      "size": 28619,
+      "sha256": "1ac7231df87314f18f2eb12eb8d5cb9c71d243015823c223e58844a08032ba79"
+    },
+    {
+      "path": "scripts/place_editor/studio/explorer_insert_button.gd",
+      "size": 3772,
+      "sha256": "2232caa70988bbedeccf38791cd3fe23b36aa8b5240e686c1af03341c03acc65"
+    },
+    {
+      "path": "scripts/place_editor/studio/explorer_services.gd",
+      "size": 3834,
+      "sha256": "4abf7555218c7307939e49430e0e63db624d3b30f18ea2fff9b27ecaaae68aa5"
+    },
+    {
+      "path": "scripts/place_editor/studio/explorer_tree.gd",
+      "size": 18924,
+      "sha256": "235148ac4232131f22dfe03d67c06d380a56925c42b1de94f1685e953013737b"
+    },
+    {
+      "path": "scripts/place_editor/studio/gizmo_drag.gd",
+      "size": 21918,
+      "sha256": "8e329cfdf05024aaec182afd2d527f95e2a49394803c4cdf50b3f9929cb6af24"
+    },
+    {
+      "path": "scripts/place_editor/studio/gizmo_geometry.gd",
+      "size": 6940,
+      "sha256": "81427b508df14cde19c4e08935f68a836fc87e6bb086a9a6214ac0efdbb6737a"
+    },
+    {
+      "path": "scripts/place_editor/studio/gizmo_overlay.gd",
+      "size": 9359,
+      "sha256": "6777a109cae37ea682edb14dff3f469ba87ffad52097c035e7d01b3beba34922"
+    },
+    {
+      "path": "scripts/place_editor/studio/grid_terrain.gd",
+      "size": 5845,
+      "sha256": "d963437cc32aefff8df37375366600772ae898875d1904fca380d8398e7b46c1"
+    },
+    {
+      "path": "scripts/place_editor/studio/help.gd",
+      "size": 5621,
+      "sha256": "7afc908a1f39372c45f3d9c03e4b0bfc41fb7347d792d9334773ad2cc1a787a0"
+    },
+    {
+      "path": "scripts/place_editor/studio/insert_object.gd",
+      "size": 16768,
+      "sha256": "f656aa7eadb1b010251a1d436e8f5b44cab1ef5482cae3757bec2002b9e4fae0"
+    },
+    {
+      "path": "scripts/place_editor/studio/inspector.gd",
+      "size": 14739,
+      "sha256": "2186e1b2ed432fe52f3f9de605a2918fb9cee76b06888f60f0d8ed4f6a26e391"
+    },
+    {
+      "path": "scripts/place_editor/studio/local_assets.gd",
+      "size": 13251,
+      "sha256": "c40091270c06e8ed40e2736918510c8eb804f7c1af7eab44ea05cb1e10f71814"
+    },
+    {
+      "path": "scripts/place_editor/studio/manifest_preview.gd",
+      "size": 17640,
+      "sha256": "cedeb34c6132c0644f1c5882bb0d77be51ece0ccee2c5eb3274f1a38e1d2ac21"
+    },
+    {
+      "path": "scripts/place_editor/studio/map_files.gd",
+      "size": 22706,
+      "sha256": "7d4cad56db68484c8cfbffd4206ca844069f7435a69301bdb289daee769e7356"
+    },
+    {
+      "path": "scripts/place_editor/studio/menus.gd",
+      "size": 21141,
+      "sha256": "1b550bdd7bf2745f9268514f8a21022e31f30ca79c0913643fbf4e20d12715a9"
+    },
+    {
+      "path": "scripts/place_editor/studio/mobile.gd",
+      "size": 14544,
+      "sha256": "e9a8b1943a9cdab607b9077fa538679036ceb9615c139dbb713b91397ee937a7"
+    },
+    {
+      "path": "scripts/place_editor/studio/model_assets.gd",
+      "size": 16082,
+      "sha256": "aac0f8f6c897cf22ef31c6017dc765dd668e06171adb49cea74e0e3986bd1ee0"
+    },
+    {
+      "path": "scripts/place_editor/studio/navigation.gd",
+      "size": 28410,
+      "sha256": "14ae685537e11f0dbb003af1ed1932ce28bf9ad5d93c813a748d5c654fef477d"
+    },
+    {
+      "path": "scripts/place_editor/studio/operations.gd",
+      "size": 4731,
+      "sha256": "d48cda22531f89850d119f53918751fd543c2c34633b721278b5463da1a865ae"
+    },
+    {
+      "path": "scripts/place_editor/studio/part_materials.gd",
+      "size": 11768,
+      "sha256": "83fb2e2c6e3e5826506d62c966e1ccaf38d0acb0e03be92e36a2b1f91a12eb7d"
+    },
+    {
+      "path": "scripts/place_editor/studio/parts.gd",
+      "size": 17181,
+      "sha256": "a0d3f79f476296185ee6ba8eca505a1f01a4b62719b5f39ceb5756a9e166768c"
+    },
+    {
+      "path": "scripts/place_editor/studio/place_assets.gd",
+      "size": 17311,
+      "sha256": "ce163d3170aafdb34dcd8927d25cc294a048b66c0ad676c76f3cc1e41ca8fe63"
+    },
+    {
+      "path": "scripts/place_editor/studio/place_files.gd",
+      "size": 21718,
+      "sha256": "721f667e177dab8cab91779ae7ae57946f6cfb22d0ec619b8eb7e9aea38cfc7e"
+    },
+    {
+      "path": "scripts/place_editor/studio/place_lifecycle.gd",
+      "size": 8513,
+      "sha256": "7b81f8c4a3db7a4a5011f4f0659e9744d829ec114266b867818be8af2d54ffd2"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_character.gd",
+      "size": 14578,
+      "sha256": "10a778dcec79c7320ee7855ace6be002a84af0aa7cc616446fd66c7096cf383a"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_emotes.gd",
+      "size": 2355,
+      "sha256": "317ebb2c5ec098b6e5647a8f793409e7f5325c169b920259210fa858483a87da"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_hud.gd",
+      "size": 5410,
+      "sha256": "8d27d67470cab741d373dbacbc1d4bef2df7825dc9ad94364708698587d20880"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_scripts.gd",
+      "size": 5857,
+      "sha256": "6abddcda917d45b4dbb4a60be9dfb4fda780394a3ec919de2108a3ce0428d0b7"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_session.gd",
+      "size": 26942,
+      "sha256": "0f164017a71067b7a139f32e889c10342c699c50be20dc7337279f8bacb27117"
+    },
+    {
+      "path": "scripts/place_editor/studio/play_snapshot.gd",
+      "size": 9823,
+      "sha256": "105cf7178e3896dd3c76a4847d7e6a3d3000e942fbc4a4157ee1ff3cd482d7da"
+    },
+    {
+      "path": "scripts/place_editor/studio/prefabs.gd",
+      "size": 12085,
+      "sha256": "f6d7a8d8dcc18562b9c4c2d46c5e3ce9a0d3651e418bed7507db99b0302140ef"
+    },
+    {
+      "path": "scripts/place_editor/studio/rbxl_import.gd",
+      "size": 27839,
+      "sha256": "18c496de38487c857a9c809eb4d433fc27eb78cd845998203ad1fbbb2a607043"
+    },
+    {
+      "path": "scripts/place_editor/studio/ribbon.gd",
+      "size": 18639,
+      "sha256": "df967eaea41b70b7da2244c64c9cc3917c07d0cd7eb41aad96dd2c4915f0c334"
+    },
+    {
+      "path": "scripts/place_editor/studio/ribbon_buttons.gd",
+      "size": 16678,
+      "sha256": "bc4c8c661ae42c45bd4f7c527fab936d7105003bbf94da6da39b7b67dd975795"
+    },
+    {
+      "path": "scripts/place_editor/studio/runtime_objects.gd",
+      "size": 8100,
+      "sha256": "eb565b933632b71a9f24285ca7758585df32c2fa689a35cb66ad4efec5c9b47d"
+    },
+    {
+      "path": "scripts/place_editor/studio/script_editor.gd",
+      "size": 27442,
+      "sha256": "df4c398814c432c562b0fd86453348a73e55e70548d29eefad64b9892a782302"
+    },
+    {
+      "path": "scripts/place_editor/studio/script_tools.gd",
+      "size": 11326,
+      "sha256": "5ab709fcc90ef3abe4e9ee3a9b2ee72045e34974c0a8c06db91e64f807be72d0"
+    },
+    {
+      "path": "scripts/place_editor/studio/selection.gd",
+      "size": 18142,
+      "sha256": "5a19af40a27d80dd1fb14db68838ba53350c09afb840af4c20dce1a2e7e9989e"
+    },
+    {
+      "path": "scripts/place_editor/studio/starter_tool_authoring.gd",
+      "size": 3619,
+      "sha256": "4b6a52e8bc286b86563257064602165ab1e02abf3990ea531e61c1f276c0bc5f"
+    },
+    {
+      "path": "scripts/place_editor/studio/studio_insert_palette.gd",
+      "size": 11602,
+      "sha256": "a72661370b79238687b2e4bcc85dbc486f1bcce5183fa35509e120949d1e435b"
+    },
+    {
+      "path": "scripts/place_editor/studio/studio_state.gd",
+      "size": 18633,
+      "sha256": "fe2e219d1f95ae97e1e37b1b6cb22920699943ea35ebbae72e1930cfa6860ac0"
+    },
+    {
+      "path": "scripts/place_editor/studio/test_controls.gd",
+      "size": 11961,
+      "sha256": "0ad34c6ce06f2cb6e0d9df6a3f9ac8a7655f4cfeac51051f8fdf8382e6187853"
+    },
+    {
+      "path": "scripts/place_editor/studio/toolbox_browser.gd",
+      "size": 20002,
+      "sha256": "9e7577bdf24f086dfa97ee135416a9302939e6027442abde3bb6d077acaacdd7"
+    },
+    {
+      "path": "scripts/place_editor/studio/toolbox_dock.gd",
+      "size": 23373,
+      "sha256": "a006769a0a4805a80cf3e39dc045267dc03285624c09f4c6b75371e1f449681c"
+    },
+    {
+      "path": "scripts/place_editor/studio/workspace.gd",
+      "size": 12881,
+      "sha256": "c41cdec4738c261afbe5a26db043571298bad78db45002274a627d23e9bb25b1"
+    },
+    {
+      "path": "scripts/player/avatar_body_scale.gd",
+      "size": 1674,
+      "sha256": "f787a5a548d72e89a5762360f027591e453affbbefea08388eeb49689ba22b84"
+    },
+    {
+      "path": "scripts/player/avatar_decal_mask.gd",
+      "size": 3451,
+      "sha256": "4dab6189dab85cb4e0bd6bfbc59ff9c885d498290235ac5a2b8bd1cb8aa76a3a"
+    },
+    {
+      "path": "scripts/player/humanoid/air_controller.gd",
+      "size": 963,
+      "sha256": "5021ebe6ab35ea79093fc90558647cd0072299a8fde5d0b5616834fb0a0592a1"
+    },
+    {
+      "path": "scripts/player/humanoid/character_collider.gd",
+      "size": 6457,
+      "sha256": "47d73c651e744243aa2c076318b70756e688e42247b9411ee67d402c6c11c071"
+    },
+    {
+      "path": "scripts/player/humanoid/character_frame.gd",
+      "size": 13982,
+      "sha256": "9555c3bf7e35476ab78d9e0e26ea7274d0b1c7c9ceb3e34d9a3b2ffa3b28a7d3"
+    },
+    {
+      "path": "scripts/player/humanoid/climb_controller.gd",
+      "size": 3444,
+      "sha256": "d816bdbef162a273b9b9206812c06bc3d67e3c50fd4aa37c5f4fa4b70c9d1a3f"
+    },
+    {
+      "path": "scripts/player/humanoid/climb_sensor.gd",
+      "size": 11558,
+      "sha256": "e00cd67a6085d7ac6ff4a41e0a775a7c2dd3307593cc9d0f4a1715463a2df0eb"
+    },
+    {
+      "path": "scripts/player/humanoid/extended_step.gd",
+      "size": 20711,
+      "sha256": "dc526ce8d5ed792dbf8d7fe893b3eca9bc1853daab09922a9ee9e09d42df0415"
+    },
+    {
+      "path": "scripts/player/humanoid/foot_clearance.gd",
+      "size": 30548,
+      "sha256": "5fe4338a6e626131a2622ea411364f67299c32177136c2db24f9340f199cc03a"
+    },
+    {
+      "path": "scripts/player/humanoid/ground_controller.gd",
+      "size": 3181,
+      "sha256": "56e1160d87833fd10ec0a2759c580be2d7c63de3d8050c932860f9ece597c2b0"
+    },
+    {
+      "path": "scripts/player/humanoid/ground_sensor.gd",
+      "size": 23114,
+      "sha256": "c65144fa71b3d2fe7ae99db38f1e9817b280f22b652e210f0dd05ba6c0525e40"
+    },
+    {
+      "path": "scripts/player/humanoid/humanoid_config.gd",
+      "size": 2341,
+      "sha256": "48a488bbac873730b218a904b06509755b5208950e785d235cb2587bc66a5c79"
+    },
+    {
+      "path": "scripts/player/humanoid/humanoid_config.tres",
+      "size": 9482,
+      "sha256": "4c702f713ab445054315e67d671589fc3d960f1bb8d2b79910f26653a750fb5a"
+    },
+    {
+      "path": "scripts/player/humanoid/jump_shelf.gd",
+      "size": 44018,
+      "sha256": "c8cb8cdbd4f52e75144eccd4d952eb36a3671a63457cf0e30da044f0de0139f0"
+    },
+    {
+      "path": "scripts/player/humanoid/state_machine.gd",
+      "size": 2409,
+      "sha256": "0f83d3954afd7820a45fdc9a941770c60683fca40ac4a08925a824b95d21d7d2"
+    },
+    {
+      "path": "scripts/player/humanoid/visual_locomotion.gd",
+      "size": 945,
+      "sha256": "e3fb30636fab7866ea9e25026cb4a5997506a55fd94f5a0936904ee104ee5769"
+    },
+    {
+      "path": "scripts/player/movement_settings.gd",
+      "size": 774,
+      "sha256": "72eb41db2efe3a6002ef7af40151f24f3a24825307154609838afc51c6b3455c"
+    },
+    {
+      "path": "scripts/player/player.gd",
+      "size": 266773,
+      "sha256": "a50f2d3e4355974efdece8eb06a653bf40f3fe336f7b93e1cd200d91c08ce923"
+    },
+    {
+      "path": "scripts/ui/avatar_preview_input_overlay.gd",
+      "size": 2208,
+      "sha256": "eaa73d5feeceee656cdb42414e3e31e082ec70fd79a9f4ab8dbb9920cd100a4e"
+    },
+    {
+      "path": "scripts/ui/experience_loading.gd",
+      "size": 8151,
+      "sha256": "e26ff79ef1a6b8d22ef78c067cbebd78f1a184bd0c347619cabf7a57f86bfb74"
+    },
+    {
+      "path": "scripts/ui/halloween_event_data.gd",
+      "size": 1994,
+      "sha256": "ad8ec6ca66b99855257ad8711d9e8e76922e17f41ab426434074f39ee611fb45"
+    },
+    {
+      "path": "scripts/ui/image_byte_decoder.gd",
+      "size": 3290,
+      "sha256": "b09e2bb8993227ea0cfeedc434d4d00b0344eaa669f4a34211d9787b71a0e88a"
+    },
+    {
+      "path": "scripts/ui/maintenance_screen.gd",
+      "size": 4587,
+      "sha256": "618708e972051bdf561247a5019ac6ec274e60300a4ea5e7926d30df4084be21"
+    },
+    {
+      "path": "scripts/ui/mode_music_toggle.gd",
+      "size": 1601,
+      "sha256": "7e1bbcd8de0678328882cb145f576975a418ce2a666f444b42e5c2e230d02cf4"
+    },
+    {
+      "path": "scripts/ui/place_reward_dialog.gd",
+      "size": 5695,
+      "sha256": "9343de08823a0621b5bba0e74e80427d8d61afe87d97570d66acf68cc33ee613"
+    },
+    {
+      "path": "scripts/ui/profile_preview_orbit.gd",
+      "size": 1429,
+      "sha256": "c87b9da3618906bbd81eefb454b737a09cd0672f15ca6ddd5f9fa0066cff8dda"
+    },
+    {
+      "path": "scripts/ui/seasonal_backdrop.gd",
+      "size": 1556,
+      "sha256": "abe01472be1d1031a42a1aba8a884a30636ecf00eed9ca9d2883a86ce9bb3f9f"
+    },
+    {
+      "path": "scripts/ui/seasonal_theme.gd",
+      "size": 22171,
+      "sha256": "2a511bee79aafe0f330437fca6f0610d7e31b38507e8a928c0ecf2f858037479"
+    },
+    {
+      "path": "scripts/ui/seasonal_theme_policy.gd",
+      "size": 2552,
+      "sha256": "4ef9359e8dc0eb21c03aee84da4f72023006023abf12a5b3a5f660df13f052af"
+    },
+    {
+      "path": "scripts/ui/startup_connection_banner.gd",
+      "size": 6096,
+      "sha256": "16e187f1c48e5a809eac896aba3b9bbba551ad553e34c75fef9ab230d7c6cd31"
+    },
+    {
+      "path": "scripts/ui/support_dialog.gd",
+      "size": 7724,
+      "sha256": "6ebfe9e08dd71f2c936d95060f05d2aee8cf0e534f0a901ba86f6c00e331acde"
+    },
+    {
+      "path": "scripts/vehicles/chaos_car.gd",
+      "size": 21270,
+      "sha256": "aa236fd6eebebcae84050f996487817f7a46e63cbde166c471135bc52f679b0c"
+    },
+    {
+      "path": "scripts/vehicles/master_car_spawner.gd",
+      "size": 2557,
+      "sha256": "aaf907c53574f749640d94c9a9b1139a9aea52c0c9155034870719b2875507b8"
+    }
+  ]
+}

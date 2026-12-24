@@ -1,0 +1,37 @@
+name: Validate public client sources
+on:
+  pull_request:
+  push:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Static source checks
+        shell: python
+        run: |
+          import ast
+          from pathlib import Path
+          import json,hashlib
+          manifest=json.loads(Path("asset-prep-manifest.json").read_text())
+          assert not any(Path(r["path"]).exists() for r in manifest["files"])
+          neutral=json.loads(Path("public_assets/manifest.json").read_text())
+          expected={"public_assets/resources/"+r["path"] for r in neutral["files"]}
+          assert {p.as_posix() for p in Path("public_assets/resources").rglob("*") if p.is_file()}==expected
+          for r in neutral["files"]:
+              p=Path("public_assets/resources")/r["path"]
+              assert r["category"] in {"original-neutral-fallback","licensed-local"}
+              assert p.stat().st_size==r["size"] and hashlib.sha256(p.read_bytes()).hexdigest()==r["sha256"]
+          for p in Path(".").rglob("*.py"):
+              if ".git" not in p.parts:
+                  ast.parse(p.read_text(encoding="utf-8-sig"))
+          for p in Path(".").rglob("*"):
+              if not p.is_file() or ".git" in p.parts:
+                  continue
+              assert p.parts[0] not in {"server","services","ops","RobloxAudioPack_2018","Roblox-Materials"}
+              assert p.suffix.lower() not in {".exe",".dll",".so",".apk",".zip",".mp3",".ogg",".wav",".db",".pem",".key"}
+          print("Static source checks passed. Prepare bundled neutral resources and compile pinned native dependencies for the verified local debug build; no private resource pack is required for this mode.")

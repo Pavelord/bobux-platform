@@ -1,0 +1,99 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/main/main.gd" id="1_main_script"]
+[ext_resource type="PackedScene" path="res://scenes/main/chat_box.tscn" id="2_chat_script"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 2
+background_color = Color(0.776471, 0.878431, 0.972549, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.658824, 0.74902, 0.847059, 1)
+ambient_light_energy = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(40, 1, 40)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(40, 1, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_LeaveBtn"]
+bg_color = Color(0.15, 0.15, 0.18, 0.75)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 16.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_LeaveBtnHover"]
+bg_color = Color(0.75, 0.2, 0.2, 0.85)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 16.0
+content_margin_bottom = 6.0
+
+[node name="Main" type="Node"]
+script = ExtResource("1_main_script")
+
+[node name="World" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
+environment = SubResource("Environment_1")
+
+[node name="Sun" type="DirectionalLight3D" parent="World"]
+rotation = Vector3(-0.785398, 0.523599, 0)
+light_energy = 1.4
+shadow_enabled = true
+
+[node name="Players" type="Node3D" parent="World"]
+
+[node name="PlayerSpawner" type="MultiplayerSpawner" parent="World"]
+spawn_path = NodePath("../Players")
+
+[node name="FallbackCamera" type="Camera3D" parent="World"]
+position = Vector3(0, 11, 14)
+rotation = Vector3(-0.575959, 0, 0)
+current = true
+fov = 70.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="LeaveButton" type="Button" parent="HUD"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -120.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 48.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0.95)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_LeaveBtn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_LeaveBtnHover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_LeaveBtnHover")
+text = "✕ Leave"
+
+[node name="HintLabel" type="Label" parent="HUD"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -260.0
+offset_top = 54.0
+offset_right = -16.0
+offset_bottom = 74.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0.4)
+theme_override_font_sizes/font_size = 11
+text = "RMB rotate · Scroll zoom · Enter chat"
+horizontal_alignment = 2
+
+[node name="ChatBox" parent="." instance=ExtResource("2_chat_script")]

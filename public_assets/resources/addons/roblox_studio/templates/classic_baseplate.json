@@ -1,0 +1,130 @@
+{
+  "format": "native-template",
+  "instances": {
+    "1": {
+      "class": "Workspace",
+      "properties": {
+        "Name": "Workspace",
+        "Gravity": 196.2
+      }
+    },
+    "2": {
+      "class": "Part",
+      "properties": {
+        "Name": "Baseplate",
+        "size": [
+          80,
+          1,
+          80
+        ],
+        "CFrame": {
+          "position": [
+            0,
+            -0.5,
+            0
+          ],
+          "rotation": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "Color3uint8": [
+          104,
+          146,
+          104
+        ],
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": true,
+        "CanQuery": true,
+        "Locked": false,
+        "Material": 256,
+        "Transparency": 0.0,
+        "TopSurface": 0,
+        "BottomSurface": 0
+      }
+    },
+    "3": {
+      "class": "SpawnLocation",
+      "properties": {
+        "Name": "SpawnLocation",
+        "size": [
+          6,
+          0.4,
+          6
+        ],
+        "CFrame": {
+          "position": [
+            0,
+            0.2,
+            0
+          ],
+          "rotation": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "Color3uint8": [
+          205,
+          218,
+          223
+        ],
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": true,
+        "CanQuery": true,
+        "Locked": false,
+        "Material": 256,
+        "Transparency": 0.0,
+        "TopSurface": 0,
+        "BottomSurface": 0,
+        "Enabled": true,
+        "Neutral": true
+      }
+    }
+  },
+  "hierarchy": [
+    {
+      "child": 1,
+      "parent": -1
+    },
+    {
+      "child": 2,
+      "parent": 1
+    },
+    {
+      "child": 3,
+      "parent": 1
+    }
+  ],
+  "warnings": [],
+  "reference": {
+    "origin": "Bobux public original starter template; no captured Roblox map"
+  }
+}

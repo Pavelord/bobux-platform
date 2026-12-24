@@ -1,0 +1,685 @@
+{
+  "schema": 1,
+  "description": "Original neutral client resource fallbacks and separately locally verified licensed font/icon files. Not original game art. No audio.",
+  "files": [
+    {
+      "path": "Roblox-Materials/ClassicSurfaceTypes/studs_atlas_preview.png",
+      "category": "original-neutral-fallback",
+      "description": "Mathematically neutral atlas, no inherited texture or relief",
+      "sha256": "a192e9b2973a4a5badd12cc1ffbf4e87436194c83435e212a3b03783c9aee97a",
+      "size": 2774
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/6372755229.asset.png",
+      "category": "original-neutral-fallback",
+      "description": "Original low-contrast simple construction grid; no copied third-party texture",
+      "sha256": "f3da91c811b8245c84556dd32da14989f9cbf2fb38c1d01cb8c3722aa636dbaf",
+      "size": 303
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/images/shirt.png",
+      "category": "original-neutral-fallback",
+      "description": "Transparent imported clothing fallback",
+      "sha256": "45e07e0e29fc59278fa0b927e4452637c3e61f6cd09009582f66e9fa78641666",
+      "size": 155
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_bk.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "13a253aecea05aa0a39be74ed0d2d934e6f2e4679fc258314377fc88d30270ea",
+      "size": 138
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_dn.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "58228d7b4d3fe4e0bf26a28e90b1dd10c7eebd2954c4eb69ff2f933ac8ad549f",
+      "size": 138
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_ft.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "13a253aecea05aa0a39be74ed0d2d934e6f2e4679fc258314377fc88d30270ea",
+      "size": 138
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_lf.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "13a253aecea05aa0a39be74ed0d2d934e6f2e4679fc258314377fc88d30270ea",
+      "size": 138
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_rt.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "13a253aecea05aa0a39be74ed0d2d934e6f2e4679fc258314377fc88d30270ea",
+      "size": 138
+    },
+    {
+      "path": "addons/rbxl_importer/builtin_assets/textures/sky/sky512_up.png",
+      "category": "original-neutral-fallback",
+      "description": "Original flat-color neutral sky face",
+      "sha256": "14eb8c6a976d7746aca94649e93ef7f0b4f870f12dd102455cc5367694af01f9",
+      "size": 138
+    },
+    {
+      "path": "addons/roblox_studio/templates/classic_baseplate.json",
+      "category": "original-neutral-fallback",
+      "description": "Original editable flat map and spawn, not a capture",
+      "sha256": "c8613dd565dcaa4b5407990eddff72f117d4412915f8372b5efb74913e8fb143",
+      "size": 2411
+    },
+    {
+      "path": "addons/roblox_studio/templates/modern_baseplate.json",
+      "category": "original-neutral-fallback",
+      "description": "Original editable flat map and spawn, not a capture",
+      "sha256": "c1d30f88c9a4b46cdbd60b5085451a48f21bdd385bbe8a24c35ac582e899cf46",
+      "size": 2413
+    },
+    {
+      "path": "assets/avatar/avatar_room_bg.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral avatar preview background",
+      "sha256": "8a26777ed911c9f27db93ea7fdc1bf4cbc45732e68f3c8c6a1af0afa852d414b",
+      "size": 2986
+    },
+    {
+      "path": "assets/avatar/bobux_chest_badge.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "4b345178da5524c40eb34567f72a970ad66eb2e8043190e1805f65f7ab07f26a",
+      "size": 777
+    },
+    {
+      "path": "assets/avatar/default_face.png",
+      "category": "original-neutral-fallback",
+      "description": "Unbranded, abstract neutral face of two dots and line",
+      "sha256": "d78684abc265cf08951e4fd054dc00813e64d27c1f6b5ce730e15bb5e1ba4024",
+      "size": 231
+    },
+    {
+      "path": "assets/avatar/pants_template_reference.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Explicit non-template notice; user-provided clothing input still supported",
+      "sha256": "dc4833efda67b100552ceb27fe6f370ea36ca820b9107df88beed2e5c5c064f3",
+      "size": 12780
+    },
+    {
+      "path": "assets/avatar/shirt_template_reference.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Explicit non-template notice; user-provided clothing input still supported",
+      "sha256": "dc4833efda67b100552ceb27fe6f370ea36ca820b9107df88beed2e5c5c064f3",
+      "size": 12780
+    },
+    {
+      "path": "assets/branding/bobux_app_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Neutral geometric application mark",
+      "sha256": "5c048e65bf324d91c5a1e86831c6ab2f26ae2db08be1167528b56f405dbcb2f4",
+      "size": 1079
+    },
+    {
+      "path": "assets/branding/bobux_logo_ui.png",
+      "category": "original-neutral-fallback",
+      "description": "Plain-text source-build identifier, not official logo",
+      "sha256": "28024196eb32bffe107482c8f2c97d3c0606c447b94a3deb66033e5a4a83ae33",
+      "size": 2549
+    },
+    {
+      "path": "assets/branding/halloween/bobux_app_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Neutral geometric application mark",
+      "sha256": "9bd4493ced762fe3355f967ec46bfef3959f666bf217e9aefb5b04a943997a57",
+      "size": 1078
+    },
+    {
+      "path": "assets/branding/halloween/bobux_logo_ui.png",
+      "category": "original-neutral-fallback",
+      "description": "Plain text seasonal fallback",
+      "sha256": "dc389c8743ec753b4ac29949f3baefb2b44d6b9c7267e2f5ce62d3b21ce3af6e",
+      "size": 2561
+    },
+    {
+      "path": "assets/branding/login_background.png",
+      "category": "original-neutral-fallback",
+      "description": "Neutral login backdrop",
+      "sha256": "ebe758186ef7f3e007732e94fbe650b0d50337ce433e35f59b9cbf995e7d08ba",
+      "size": 1211
+    },
+    {
+      "path": "assets/currency/boblox.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "4b345178da5524c40eb34567f72a970ad66eb2e8043190e1805f65f7ab07f26a",
+      "size": 777
+    },
+    {
+      "path": "assets/events/winterfest/app-icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Neutral geometric application mark",
+      "sha256": "8940044fbdd5ec51960640cba9986df46b8213bbf45dc56b82dae134561662d8",
+      "size": 1079
+    },
+    {
+      "path": "assets/events/winterfest/menu_snow.png",
+      "category": "original-neutral-fallback",
+      "description": "Transparent decorative overlay; snow artwork excluded",
+      "sha256": "06ab142c3bad172a564f50931dd667c07af918ed7298107b0c41f79cd761cc8f",
+      "size": 143
+    },
+    {
+      "path": "assets/events/winterfest/reward-2027.png",
+      "category": "original-neutral-fallback",
+      "description": "Text card for reward with artwork not supplied",
+      "sha256": "bceb4d753dd46996d36d62da913d5d0ed2427290bed5bfc271bd73ec8a278aed",
+      "size": 2879
+    },
+    {
+      "path": "assets/events/winterfest/reward-christmas.png",
+      "category": "original-neutral-fallback",
+      "description": "Text card for reward with artwork not supplied",
+      "sha256": "143821b4e51ce6ae919ec8c519ab9f10b711d2983bdb1bf4c126fd7df0088c6e",
+      "size": 2728
+    },
+    {
+      "path": "assets/events/winterfest/reward-snowman.png",
+      "category": "original-neutral-fallback",
+      "description": "Text card for reward with artwork not supplied",
+      "sha256": "68938aec9dcca08cb4e535241c160f03c6380b356fdc10f9d53466b1f195219f",
+      "size": 2593
+    },
+    {
+      "path": "assets/events/winterfest/snowflake.png",
+      "category": "original-neutral-fallback",
+      "description": "Original geometric snow particle",
+      "sha256": "f4ee3b9f4c370aff830732f8732591b86e71854857256652cb020a22fb4c16b2",
+      "size": 227
+    },
+    {
+      "path": "assets/events/winterfest/the-lost-star.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral event card, no map artwork",
+      "sha256": "8771b3b75eb863d7c6494a9ce949fd84146e6b0c2115b573cd190a107a616d2b",
+      "size": 8431
+    },
+    {
+      "path": "assets/fonts/CASCADIA-LICENSE.txt",
+      "category": "licensed-local",
+      "description": "Cascadia Mono, SIL Open Font License 1.1; adjacent original notice",
+      "sha256": "51882cd3cdba4e16f220f44ddb08a635c38c44ea6e0975db2574f4be6f958238",
+      "size": 4489
+    },
+    {
+      "path": "assets/fonts/CascadiaMono.ttf",
+      "category": "licensed-local",
+      "description": "Cascadia Mono, SIL Open Font License 1.1; adjacent original notice",
+      "sha256": "0e141cb99609f6f10ad05313fd1807d5cc9e28658dcbb35ab162e52ff67dc718",
+      "size": 371352
+    },
+    {
+      "path": "assets/loading/background.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral loading backdrop",
+      "sha256": "b5cc56a77edf4f473fec0f4bd3831cb17157e6fe4e6b99f408dda75378dfdfa4",
+      "size": 2986
+    },
+    {
+      "path": "assets/loading/spinner.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "88ec25c928042b01aad9ace54c80d4989339e8804f61cd34df84635aaaf4a900",
+      "size": 603
+    },
+    {
+      "path": "assets/mobile/bobux_badge_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "4b345178da5524c40eb34567f72a970ad66eb2e8043190e1805f65f7ab07f26a",
+      "size": 777
+    },
+    {
+      "path": "assets/mobile/developer_badge_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "4b345178da5524c40eb34567f72a970ad66eb2e8043190e1805f65f7ab07f26a",
+      "size": 777
+    },
+    {
+      "path": "assets/mobile/inventory_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "380ed1e2adcada19813c0a8a274e299f00ae736531d6fc9b79be123cbf98a845",
+      "size": 592
+    },
+    {
+      "path": "assets/mobile/jump_button.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "f47c524ca16f8cb5177c74237f3b751afc57813c6e2ddb08128fdfcf84fb40f4",
+      "size": 616
+    },
+    {
+      "path": "assets/mobile/jump_button_pressed.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "2b1e1b554ec8d41921a5a759c4910ba7a56a530355b8a388425ec09054105dad",
+      "size": 618
+    },
+    {
+      "path": "assets/mobile/shift_lock_off.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "ec434bda28bb529323da19140c6f03b8c944f55c69433b5683329439278f7dd3",
+      "size": 637
+    },
+    {
+      "path": "assets/mobile/shift_lock_on.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "dc05ee1e4c15c96f2c040063232d1201ae60191ecbca54347be46358868f645f",
+      "size": 630
+    },
+    {
+      "path": "assets/mobile/sprint_button.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "9436ef523d2f25a7ceee5f7d72626721c5014a29cee9f72115fdd386e5e03c7c",
+      "size": 721
+    },
+    {
+      "path": "assets/studio/icons/lucide/LICENSE",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "size": 3208
+    },
+    {
+      "path": "assets/studio/icons/lucide/anchor.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "1a74050e4d53e2a4e94e6af3fb849b1eb1dfe0ba98033b956d236fcf96545876",
+      "size": 329
+    },
+    {
+      "path": "assets/studio/icons/lucide/audio.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "b5db56ef4f4134bdd1cd4842f846ec4d894f4ad94a69540fd47867ec523d3f43",
+      "size": 296
+    },
+    {
+      "path": "assets/studio/icons/lucide/box-select.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "48a173ef82dbdff1e3f804a56928c4b9b5a0e0392279cdc34d00aa1da30c9338",
+      "size": 361
+    },
+    {
+      "path": "assets/studio/icons/lucide/box.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "468a128ea9667f040aa39e6eb00bdb0ba2651a636b7ce5590f9ddc4a5a87bd3a",
+      "size": 396
+    },
+    {
+      "path": "assets/studio/icons/lucide/boxes.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "8010783f043ed4594644305c25c8772b4715547dd79407231d8c28f89d4f5744",
+      "size": 819
+    },
+    {
+      "path": "assets/studio/icons/lucide/briefcase-business.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "5468c0842e8cc94fd29cb9466488d3d1b3eaae0af31b2227db03acac646147ce",
+      "size": 383
+    },
+    {
+      "path": "assets/studio/icons/lucide/chevron-down.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "8aede5c90c6b9d9ce259c9c350e24f4f0d30e468aae8b1e0bd843d28a954a079",
+      "size": 231
+    },
+    {
+      "path": "assets/studio/icons/lucide/circle-dot.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "44a5ed7c5c27eaf501728241e4c63a5941fb348ac184bcb67a210cece6ff49b5",
+      "size": 274
+    },
+    {
+      "path": "assets/studio/icons/lucide/circle.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "9d9ab90bb6de4a4dd5d44fc3afb404ed5ebe38992f88cec09ee43e8ebbcc6d99",
+      "size": 239
+    },
+    {
+      "path": "assets/studio/icons/lucide/copy.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "60d9bd1bf20ceead82dcaa9f080eb762095edf2fcfba312f0bd934f6f4c2b101",
+      "size": 334
+    },
+    {
+      "path": "assets/studio/icons/lucide/download.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "aa9a37f6e91dd4acb98fe7ffeccb7f1cb4a82f4ed8ad6209da16d4c220f825ce",
+      "size": 313
+    },
+    {
+      "path": "assets/studio/icons/lucide/ellipsis.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "828c17c07763e3d26d1b9bf6dc2994a032dac8945b06b08f8d2d416156cbd79e",
+      "size": 307
+    },
+    {
+      "path": "assets/studio/icons/lucide/file-code-2.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "1ad2199090fe8f8619e4cb1faa3b142ee0c7b308c51f0f465a3197d56d27e2b5",
+      "size": 439
+    },
+    {
+      "path": "assets/studio/icons/lucide/folder-open.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "df885bf539146a629f0e6a6bf606038fdf2228548ccb3b4db712ac8e02ca6aad",
+      "size": 396
+    },
+    {
+      "path": "assets/studio/icons/lucide/group.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "e103fa549d535dc1b26d2811f4f9dcef0f8ffa8bb4789d0ff7c9406f9c56125d",
+      "size": 469
+    },
+    {
+      "path": "assets/studio/icons/lucide/history.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "6877443d86dc1ffd1f108046d0a891da01e248364fa800d18a8ad42e877b6570",
+      "size": 319
+    },
+    {
+      "path": "assets/studio/icons/lucide/images.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "4661c848015100f6e192b3284f33b9b284e29e93a2c130c5e051d164d63d321c",
+      "size": 440
+    },
+    {
+      "path": "assets/studio/icons/lucide/list-tree.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "36f508a1fa51ff5667f9114497a17be53f81d44b65f8da527280e27747ae5995",
+      "size": 350
+    },
+    {
+      "path": "assets/studio/icons/lucide/lock.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "bc6bbe63cdc0b934bbd02d9eff10c4f2a039dc09fff42a665470cbc56f559e5a",
+      "size": 304
+    },
+    {
+      "path": "assets/studio/icons/lucide/mountain.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "2463e4dc14d10f5063111ec7752a075c3788072c28780002d803d1b6f519e126",
+      "size": 243
+    },
+    {
+      "path": "assets/studio/icons/lucide/mouse-pointer-2.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "48fc4e450da0a363334100f09de3e8fbfb374a5102ed732442d19019afd83a39",
+      "size": 351
+    },
+    {
+      "path": "assets/studio/icons/lucide/move.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "0b5a1c4dfa9e4de4af087dabf24e129a8f3a8aea34d8d1f045475fcad6d303e8",
+      "size": 366
+    },
+    {
+      "path": "assets/studio/icons/lucide/palette.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "acf3abc7d0a2e94a65c14b407f11b1bf76b0510cd08858eaf7a4f7bbfb1bab21",
+      "size": 566
+    },
+    {
+      "path": "assets/studio/icons/lucide/panels-top-left.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "5207ceb70278a65289300b3c28df53d6604081fd4518137660287f0bd4077aa5",
+      "size": 302
+    },
+    {
+      "path": "assets/studio/icons/lucide/pause.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "bd9e7478ea85f8608858d1d49abda8501abd4e43333d06ca90a468cea9eead33",
+      "size": 308
+    },
+    {
+      "path": "assets/studio/icons/lucide/person-standing.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "e0219ff9cd0462ee90a266900b08621dc07b36b9a7d2824a499536224e3156a2",
+      "size": 318
+    },
+    {
+      "path": "assets/studio/icons/lucide/play.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "0775bdac2c2e91262211e431f6c4e763ee1b783f46c5657e51de737d6eb0180e",
+      "size": 301
+    },
+    {
+      "path": "assets/studio/icons/lucide/plus.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "d5a479b9933d38487cba3502ac12197a533b40e9c2ca48c59849b0657d533419",
+      "size": 251
+    },
+    {
+      "path": "assets/studio/icons/lucide/redo-2.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "de3c8c243381809242facfca0e975d522cb496e9647e484614f85791964edbfb",
+      "size": 303
+    },
+    {
+      "path": "assets/studio/icons/lucide/refresh-cw.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "d1fff82d778cad3c9b8ef444e2abde8d884992d806008abb8aa14bbe33276708",
+      "size": 387
+    },
+    {
+      "path": "assets/studio/icons/lucide/rotate-cw.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "6dda367ef50650b9cb0142fab68477acbe4287d84201a26553698f75b259878c",
+      "size": 294
+    },
+    {
+      "path": "assets/studio/icons/lucide/save.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "116470c41a49afb6d1d88a65b46e3252ce157b9873ff3c2fc0730129dc468784",
+      "size": 412
+    },
+    {
+      "path": "assets/studio/icons/lucide/scaling.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "5a901781cd7591d2f741f09f9de9c94190d1b3fe3e911ddbec999dac93eb290d",
+      "size": 355
+    },
+    {
+      "path": "assets/studio/icons/lucide/search.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "eddc2cb44a44ce4876cc24865a87ffadd2769831126726dcb4a9cb06b27d61b6",
+      "size": 270
+    },
+    {
+      "path": "assets/studio/icons/lucide/sliders-horizontal.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "6339361caccb5e90b739e912fb8e40c049c906d88fe260d42443d66e7dd6471f",
+      "size": 417
+    },
+    {
+      "path": "assets/studio/icons/lucide/square.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "cd2689fa1ee7f2b59840726b4fb71654a6a4a3924084c8e314281d2b8576c444",
+      "size": 256
+    },
+    {
+      "path": "assets/studio/icons/lucide/terminal.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "b411af0bf68a9dc90a998fd17eca414352b6d99e4ba7c7c373951ac2d3f69a4c",
+      "size": 256
+    },
+    {
+      "path": "assets/studio/icons/lucide/trash-2.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "76cf852f1a0cb957818737208097db0cbf78d1579b7d8e0ada86fc6741798fa7",
+      "size": 384
+    },
+    {
+      "path": "assets/studio/icons/lucide/undo-2.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "8b974555955bff1d83823ab784b7354c101a9324ae0b2572195c7c62cd346a16",
+      "size": 304
+    },
+    {
+      "path": "assets/studio/icons/lucide/x.svg",
+      "category": "licensed-local",
+      "description": "Lucide Icons, ISC and upstream MIT; adjacent original LICENSE",
+      "sha256": "f2a1ec38b3d91bfb6abd9a838ebde05723148701f17ff7fb66b3c377a904b7bb",
+      "size": 255
+    },
+    {
+      "path": "assets/studio_templates/classic_baseplate.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Public starter template card",
+      "sha256": "6c421810b898b8ba11bf2c75ec757dfd3e30f4f9c11e8763c679950e4122cdc2",
+      "size": 3664
+    },
+    {
+      "path": "assets/studio_templates/modern_baseplate.jpg",
+      "category": "original-neutral-fallback",
+      "description": "Public starter template card",
+      "sha256": "d41304558a323a37812ca921574a87e892d982b1da73a0c652216e8fcefd24e7",
+      "size": 3772
+    },
+    {
+      "path": "assets/textures/icons/settings_white.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral settings icon",
+      "sha256": "e2f61e5f1e80a8b983f57fb263909af174db8b4a20de4140a5c7a7b7f251bc89",
+      "size": 334
+    },
+    {
+      "path": "assets/ui/chat_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "a2b330695769fef2d8a9002ea8643f025c2c403ec32b65b70c14e9d29ab041e9",
+      "size": 666
+    },
+    {
+      "path": "assets/ui/daily_gift.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral gift icon",
+      "sha256": "619967922f0d2dc4c47594797eb43679fc58c3c9c9161c946ebc19e1337c271e",
+      "size": 303
+    },
+    {
+      "path": "assets/ui/halloween/inventory.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral inventory icon",
+      "sha256": "7fcec556b804897a8930259b23ac3412fb5efc913436b00a5881338d166402df",
+      "size": 277
+    },
+    {
+      "path": "assets/ui/halloween/menu.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral menu icon",
+      "sha256": "af06d81eb3f6a511785e4ea07add41415f591c110ca46f7cf9bf01f8055278b4",
+      "size": 230
+    },
+    {
+      "path": "assets/ui/halloween/messages.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral messages icon",
+      "sha256": "5d5b953901af9b521042e24b447d74c481ddd231c76f753f6278dd582f79891c",
+      "size": 234
+    },
+    {
+      "path": "assets/ui/menu_icon.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "9614cc66c681b0fe234f318b5dd4847f74105613f0581a4914dafba78fb95429",
+      "size": 490
+    },
+    {
+      "path": "assets/ui/music_note.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral note control icon (silent; no sound/audio)",
+      "sha256": "4e1e5226f41ec80d1177cb75c44dd2d1d8cf11812b1f1bae4edc3cd4e5c81224",
+      "size": 283
+    },
+    {
+      "path": "assets/ui/pass_shop.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral shop icon",
+      "sha256": "b25fc0c0e24ea48681d4980a317c7074e4564061c3aebb3a65c4c8207e6525c0",
+      "size": 277
+    },
+    {
+      "path": "icon.svg",
+      "category": "original-neutral-fallback",
+      "description": "Neutral source-build mark",
+      "sha256": "9fb5247d9ba55dfb1539bf4df736ff61f8d28af156b451245f16ef445c559c43",
+      "size": 261
+    },
+    {
+      "path": "images/spawn.png",
+      "category": "original-neutral-fallback",
+      "description": "Original basic semantic interface icon",
+      "sha256": "a2e8084cf64683ac24430bf65c04be4018583937c7a5c8babcd987216753b55f",
+      "size": 384
+    },
+    {
+      "path": "obby1/colorful_100-stage_obby.glb",
+      "category": "original-neutral-fallback",
+      "description": "Original geometric starter obstacle course; not archived obby.",
+      "sha256": "1156f7e9768f1d5137b2404f3cb944efd32b084242e419ef70d531866e042b77",
+      "size": 3232
+    },
+    {
+      "path": "obby2/source/Level1ObbyParkour.glb",
+      "category": "original-neutral-fallback",
+      "description": "Original geometric starter obstacle course; not archived obby.",
+      "sha256": "baa5a2182ed0060f42e8589a16e2c0f9a97fe3c0f4c952c824bca9c22af2af10",
+      "size": 3240
+    }
+  ]
+}

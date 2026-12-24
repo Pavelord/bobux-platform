@@ -1,0 +1,30 @@
+import os
+from pathlib import Path
+root = Path(Dir('#').abspath).parents[1]
+godot = root / 'deps/godot-cpp'
+luau = root / 'deps/luau'
+output_dir_arg = ARGUMENTS.pop('output_dir', None)
+env = SConscript(str(godot / 'SConstruct')).Clone()
+# Unix and Android toolchains both default to .os, even though the object
+# code changes across the platform, architecture and build target.
+shared_object_suffix = env.subst('$SHOBJSUFFIX')
+if not shared_object_suffix.startswith(env['suffix']):
+    env.Replace(SHOBJSUFFIX=env['suffix'] + shared_object_suffix)
+env.Append(CPPDEFINES=['LAPI_GDEXTENSION', 'BOBUX_NATIVE_LUAU', ('LUA_USE_LONGJMP', 1)])
+env['CPPDEFINES'] = [d for d in env['CPPDEFINES'] if not (isinstance(d, (tuple, list)) and d[0] == '_HAS_EXCEPTIONS') and d != '_HAS_EXCEPTIONS=0']
+env.Append(CPPDEFINES=[('_HAS_EXCEPTIONS', 1)])
+env.Append(CPPPATH=[str(Dir('compat')), str(Dir('src'))] + [str(luau / part / 'include') for part in ['VM', 'Compiler', 'Ast', 'Common', 'Bytecode']])
+if env['platform'] == 'windows':
+    env.Append(CCFLAGS=['/std:c++17', '/EHsc'])
+    env.Append(LINKFLAGS=['/MAP'])
+else:
+    env.Append(CCFLAGS=['-std=c++17', '-fexceptions'])
+sources = Glob('src/*.cpp') + Glob('src/classes/*.cpp') + Glob('compat/*.cpp') + ['register_types.cpp']
+for part in ['VM', 'Compiler', 'Ast', 'Common', 'Bytecode']:
+    for source in sorted((luau / part / 'src').glob('*.cpp')):
+        sources.append(env.SharedObject('build/' + part + '/' + source.stem, str(source)))
+output_dir = Path(output_dir_arg or str(root / 'addons/luaAPI/bin'))
+if not output_dir.is_absolute():
+    output_dir = root / output_dir
+library = env.SharedLibrary(str(output_dir / ('libbobuxluau' + env['suffix'] + env['SHLIBSUFFIX'])), sources)
+Default(library)
